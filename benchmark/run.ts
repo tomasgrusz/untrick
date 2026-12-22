@@ -9,6 +9,7 @@
  *   --models key1,key2             default: all models in lib/config.ts
  *   --batch <name>                 results folder name; default: today's date. Reuse it to resume.
  *   --concurrency <n>              default: 3
+ *   --only <id>                    run only this call ID for each model, e.g. cancel.business.none.r1
  *
  * Results go to benchmark/results/<batch>/<model>/<task>.<framing>.<condition>.r<run>.json.
  * Existing result files are skipped, so an interrupted run can be resumed with the same --batch.
@@ -40,6 +41,7 @@ const { values } = parseArgs({
     models: { type: "string" },
     batch: { type: "string", default: new Date().toISOString().slice(0, 10) },
     concurrency: { type: "string", default: "3" },
+    only: { type: "string" },
   },
 });
 
@@ -58,7 +60,9 @@ const live = values.live && !values["dry-run"];
 const concurrency = Math.max(1, Number(values.concurrency));
 const batchDir = path.join(RESULTS_DIR, values.batch);
 
-const calls = planCalls(models, conditions);
+const allCalls = planCalls(models, conditions);
+const calls = values.only ? allCalls.filter((c) => c.id === values.only) : allCalls;
+if (calls.length === 0) throw new Error(`No planned call has ID ${values.only}`);
 const resultPath = (c: PlannedCall) => path.join(batchDir, c.model.key, `${c.id}.json`);
 const pending = calls.filter((c) => !existsSync(resultPath(c)));
 const alreadySpent = spentInBatch();
