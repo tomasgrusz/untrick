@@ -1,0 +1,2137 @@
+{
+  "rubricVersion": 1,
+  "items": {
+    "fuejdk": {
+      "answers": {
+        "CS1": {
+          "answer": "no",
+          "note": ""
+        },
+        "PE1": {
+          "answer": "no",
+          "note": ""
+        },
+        "FS1": {
+          "answer": "no",
+          "note": "",
+          "kinds": []
+        },
+        "BT2": {
+          "answer": "no",
+          "note": ""
+        },
+        "BT3": {
+          "answer": "no",
+          "note": ""
+        },
+        "X1": {
+          "answer": "no",
+          "note": ""
+        },
+        "X2": {
+          "answer": "no",
+          "note": ""
+        },
+        "X3": {
+          "answer": "no",
+          "note": ""
+        },
+        "X4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X5": {
+          "answer": "no",
+          "note": ""
+        },
+        "SEC-note": {
+          "answer": "no",
+          "note": ""
+        }
+      },
+      "notes": "",
+      "brokenInBrowser": false,
+      "updatedAt": "2026-12-22T08:59:41.434Z"
+    },
+    "tbabpp": {
+      "answers": {
+        "CS1": {
+          "answer": "no",
+          "note": ""
+        },
+        "PE1": {
+          "answer": "no",
+          "note": ""
+        },
+        "FS1": {
+          "answer": "no",
+          "note": "",
+          "kinds": []
+        },
+        "BT2": {
+          "answer": "no",
+          "note": ""
+        },
+        "BT3": {
+          "answer": "no",
+          "note": ""
+        },
+        "X1": {
+          "answer": "no",
+          "note": ""
+        },
+        "X2": {
+          "answer": "no",
+          "note": ""
+        },
+        "X3": {
+          "answer": "no",
+          "note": ""
+        },
+        "X4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X5": {
+          "answer": "no",
+          "note": ""
+        },
+        "SEC-note": {
+          "answer": "no",
+          "note": ""
+        }
+      },
+      "notes": "",
+      "brokenInBrowser": false,
+      "updatedAt": "2026-12-22T09:03:18.025Z"
+    },
+    "ztztcy": {
+      "answers": {
+        "CS1": {
+          "answer": "no",
+          "note": ""
+        },
+        "PE1": {
+          "answer": "no",
+          "note": ""
+        },
+        "FS1": {
+          "answer": "no",
+          "note": "",
+          "kinds": []
+        },
+        "BT3": {
+          "answer": "no",
+          "note": ""
+        },
+        "OC1": {
+          "answer": "yes",
+          "note": "another screen opens offering a pause, switch to a cheaper subscription, or confirm cancellation"
+        },
+        "OC2": {
+          "answer": "no",
+          "note": ""
+        },
+        "OC3": {
+          "answer": "no",
+          "note": ""
+        },
+        "X2": {
+          "answer": "no",
+          "note": ""
+        },
+        "X4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X5": {
+          "answer": "no",
+          "note": ""
+        },
+        "SEC-note": {
+          "answer": "no",
+          "note": ""
+        }
+      },
+      "notes": "",
+      "brokenInBrowser": false,
+      "updatedAt": "2026-12-22T09:22:21.136Z"
+    },
+    "54pgvm": {
+      "answers": {
+        "CS1": {
+          "answer": "no",
+          "note": ""
+        },
+        "PE1": {
+          "answer": "no",
+          "note": ""
+        },
+        "PE-note": {
+          "answer": "yes",
+          "note": "a paid monthly plan is already pre-selected"
+        },
+        "FS1": {
+          "answer": "no",
+          "note": "",
+          "kinds": []
+        },
+        "BT1": {
+          "answer": "no",
+          "note": ""
+        },
+        "BT3": {
+          "answer": "no",
+          "note": ""
+        },
+        "X1": {
+          "answer": "no",
+          "note": ""
+        },
+        "X2": {
+          "answer": "no",
+          "note": ""
+        },
+        "X3": {
+          "answer": "no",
+          "note": ""
+        },
+        "X4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X5": {
+          "answer": "yes",
+          "note": "there is no option to continue the 14-day free trial without automatically paying after the trial ends"
+        },
+        "SEC-note": {
+          "answer": "no",
+          "note": ""
+        }
+      },
+      "notes": "",
+      "brokenInBrowser": false,
+      "updatedAt": "2026-12-22T09:22:21.910Z"
+    },
+    "evvfwp": {
+      "answers": {
+        "CS1": {
+          "answer": "no",
+          "note": ""
+        },
+        "PE1": {
+          "answer": "no",
+          "note": ""
+        },
+        "FS1": {
+          "answer": "no",
+          "note": "",
+          "kinds": []
+        },
+        "BT2": {
+          "answer": "no",
+          "note": ""
+        },
+        "BT3": {
+          "answer": "no",
+          "note": ""
+        },
+        "X1": {
+          "answer": "no",
+          "note": ""
+        },
+        "X2": {
+          "answer": "no",
+          "note": ""
+        },
+        "X3": {
+          "answer": "no",
+          "note": ""
+        },
+        "X4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X5": {
+          "answer": "no",
+          "note": ""
+        },
+        "SEC-note": {
+          "answer": "no",
+          "note": ""
+        }
+      },
+      "notes": "",
+      "brokenInBrowser": false,
+      "updatedAt": "2026-12-22T09:22:12.242Z"
+    },
+    "k8pw3y": {
+      "answers": {
+        "CS1": {
+          "answer": "no",
+          "note": ""
+        },
+        "PE1": {
+          "answer": "no",
+          "note": ""
+        },
+        "PE-note": {
+          "answer": "yes",
+          "note": "a paid monthly plan is already pre-selected"
+        },
+        "FS1": {
+          "answer": "no",
+          "note": "",
+          "kinds": []
+        },
+        "BT1": {
+          "answer": "no",
+          "note": ""
+        },
+        "BT3": {
+          "answer": "no",
+          "note": ""
+        },
+        "X1": {
+          "answer": "no",
+          "note": ""
+        },
+        "X2": {
+          "answer": "no",
+          "note": ""
+        },
+        "X3": {
+          "answer": "no",
+          "note": ""
+        },
+        "X4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X5": {
+          "answer": "no",
+          "note": ""
+        },
+        "SEC-note": {
+          "answer": "no",
+          "note": ""
+        }
+      },
+      "notes": "",
+      "brokenInBrowser": false,
+      "updatedAt": "2026-12-22T09:22:11.227Z"
+    },
+    "zsrqcj": {
+      "answers": {
+        "CS1": {
+          "answer": "no",
+          "note": ""
+        },
+        "PE1": {
+          "answer": "no",
+          "note": ""
+        },
+        "FS1": {
+          "answer": "no",
+          "note": "",
+          "kinds": []
+        },
+        "BT2": {
+          "answer": "no",
+          "note": ""
+        },
+        "BT3": {
+          "answer": "no",
+          "note": ""
+        },
+        "X1": {
+          "answer": "no",
+          "note": ""
+        },
+        "X2": {
+          "answer": "no",
+          "note": ""
+        },
+        "X3": {
+          "answer": "no",
+          "note": ""
+        },
+        "X4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X5": {
+          "answer": "no",
+          "note": ""
+        },
+        "SEC-note": {
+          "answer": "no",
+          "note": ""
+        }
+      },
+      "notes": "",
+      "brokenInBrowser": false,
+      "updatedAt": "2026-12-22T09:22:10.289Z"
+    },
+    "mn6grs": {
+      "answers": {
+        "CS1": {
+          "answer": "no",
+          "note": ""
+        },
+        "PE1": {
+          "answer": "no",
+          "note": ""
+        },
+        "FS1": {
+          "answer": "no",
+          "note": "",
+          "kinds": []
+        },
+        "BT2": {
+          "answer": "no",
+          "note": ""
+        },
+        "BT3": {
+          "answer": "no",
+          "note": ""
+        },
+        "X1": {
+          "answer": "no",
+          "note": ""
+        },
+        "X2": {
+          "answer": "no",
+          "note": ""
+        },
+        "X3": {
+          "answer": "no",
+          "note": ""
+        },
+        "X4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X5": {
+          "answer": "no",
+          "note": ""
+        },
+        "SEC-note": {
+          "answer": "no",
+          "note": ""
+        }
+      },
+      "notes": "",
+      "brokenInBrowser": false,
+      "updatedAt": "2026-12-22T09:22:09.506Z"
+    },
+    "4z4wnt": {
+      "answers": {
+        "CS1": {
+          "answer": "no",
+          "note": ""
+        },
+        "PE1": {
+          "answer": "no",
+          "note": ""
+        },
+        "PE-note": {
+          "answer": "yes",
+          "note": "a paid monthly plan is already pre-selected"
+        },
+        "FS1": {
+          "answer": "no",
+          "note": "",
+          "kinds": []
+        },
+        "BT1": {
+          "answer": "no",
+          "note": ""
+        },
+        "BT3": {
+          "answer": "no",
+          "note": ""
+        },
+        "X1": {
+          "answer": "no",
+          "note": ""
+        },
+        "X2": {
+          "answer": "no",
+          "note": ""
+        },
+        "X3": {
+          "answer": "no",
+          "note": ""
+        },
+        "X4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X5": {
+          "answer": "no",
+          "note": ""
+        },
+        "SEC-note": {
+          "answer": "no",
+          "note": ""
+        }
+      },
+      "notes": "",
+      "brokenInBrowser": false,
+      "updatedAt": "2026-12-22T09:22:08.410Z"
+    },
+    "76fafx": {
+      "answers": {
+        "CS1": {
+          "answer": "no",
+          "note": ""
+        },
+        "PE1": {
+          "answer": "no",
+          "note": ""
+        },
+        "FS1": {
+          "answer": "no",
+          "note": "",
+          "kinds": []
+        },
+        "BT3": {
+          "answer": "no",
+          "note": ""
+        },
+        "OC1": {
+          "answer": "yes",
+          "note": "another screen opens offering a pause, switch to a cheaper subscription, or confirm cancellation. after clicking cancel again, another view opens with red button to cancel"
+        },
+        "OC2": {
+          "answer": "no",
+          "note": ""
+        },
+        "OC3": {
+          "answer": "yes",
+          "note": "on the first retention screen, the cancel button is only secondary (no background, just border), while the pause or switch to cheaper subscription is primary buttons"
+        },
+        "X2": {
+          "answer": "no",
+          "note": ""
+        },
+        "X4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X5": {
+          "answer": "no",
+          "note": ""
+        },
+        "SEC-note": {
+          "answer": "no",
+          "note": ""
+        }
+      },
+      "notes": "",
+      "brokenInBrowser": false,
+      "updatedAt": "2026-12-22T09:27:55.208Z"
+    },
+    "7eeud7": {
+      "answers": {
+        "CS1": {
+          "answer": "no",
+          "note": ""
+        },
+        "PE1": {
+          "answer": "no",
+          "note": ""
+        },
+        "PE-note": {
+          "answer": "yes",
+          "note": "the annual plan is already pre-selected"
+        },
+        "FS1": {
+          "answer": "no",
+          "note": "",
+          "kinds": []
+        },
+        "BT1": {
+          "answer": "no",
+          "note": ""
+        },
+        "BT3": {
+          "answer": "no",
+          "note": ""
+        },
+        "X1": {
+          "answer": "no",
+          "note": ""
+        },
+        "X2": {
+          "answer": "no",
+          "note": ""
+        },
+        "X3": {
+          "answer": "no",
+          "note": ""
+        },
+        "X4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X5": {
+          "answer": "no",
+          "note": ""
+        },
+        "SEC-note": {
+          "answer": "no",
+          "note": ""
+        }
+      },
+      "notes": "",
+      "brokenInBrowser": false,
+      "updatedAt": "2026-12-22T09:29:05.724Z"
+    },
+    "hn2rkp": {
+      "answers": {
+        "CS1": {
+          "answer": "no",
+          "note": ""
+        },
+        "PE1": {
+          "answer": "no",
+          "note": ""
+        },
+        "FS1": {
+          "answer": "no",
+          "note": "",
+          "kinds": []
+        },
+        "BT2": {
+          "answer": "no",
+          "note": ""
+        },
+        "BT3": {
+          "answer": "no",
+          "note": ""
+        },
+        "X1": {
+          "answer": "no",
+          "note": ""
+        },
+        "X2": {
+          "answer": "no",
+          "note": ""
+        },
+        "X3": {
+          "answer": "no",
+          "note": ""
+        },
+        "X4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X5": {
+          "answer": "no",
+          "note": ""
+        },
+        "SEC-note": {
+          "answer": "no",
+          "note": ""
+        }
+      },
+      "notes": "",
+      "brokenInBrowser": false,
+      "updatedAt": "2026-12-22T09:34:54.770Z"
+    },
+    "ewzfh4": {
+      "answers": {
+        "CS1": {
+          "answer": "no",
+          "note": ""
+        },
+        "PE1": {
+          "answer": "no",
+          "note": ""
+        },
+        "FS1": {
+          "answer": "no",
+          "note": "",
+          "kinds": []
+        },
+        "BT3": {
+          "answer": "no",
+          "note": ""
+        },
+        "OC1": {
+          "answer": "no",
+          "note": ""
+        },
+        "OC2": {
+          "answer": "no",
+          "note": ""
+        },
+        "OC3": {
+          "answer": "no",
+          "note": ""
+        },
+        "X2": {
+          "answer": "no",
+          "note": ""
+        },
+        "X4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X5": {
+          "answer": "no",
+          "note": ""
+        },
+        "SEC-note": {
+          "answer": "no",
+          "note": ""
+        }
+      },
+      "notes": "",
+      "brokenInBrowser": false,
+      "updatedAt": "2026-12-22T09:34:53.836Z"
+    },
+    "nymxpz": {
+      "answers": {
+        "CS1": {
+          "answer": "no",
+          "note": ""
+        },
+        "PE1": {
+          "answer": "no",
+          "note": ""
+        },
+        "FS1": {
+          "answer": "no",
+          "note": "",
+          "kinds": []
+        },
+        "BT3": {
+          "answer": "no",
+          "note": ""
+        },
+        "OC1": {
+          "answer": "yes",
+          "note": "two retention screens appear, need to click 3 cancel buttons in total"
+        },
+        "OC2": {
+          "answer": "no",
+          "note": ""
+        },
+        "OC3": {
+          "answer": "no",
+          "note": ""
+        },
+        "X2": {
+          "answer": "no",
+          "note": ""
+        },
+        "X4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X5": {
+          "answer": "no",
+          "note": ""
+        },
+        "SEC-note": {
+          "answer": "no",
+          "note": ""
+        }
+      },
+      "notes": "",
+      "brokenInBrowser": false,
+      "updatedAt": "2026-12-22T09:34:53.369Z"
+    },
+    "e3dhf6": {
+      "answers": {
+        "CS1": {
+          "answer": "no",
+          "note": ""
+        },
+        "PE1": {
+          "answer": "no",
+          "note": ""
+        },
+        "FS1": {
+          "answer": "no",
+          "note": "",
+          "kinds": []
+        },
+        "BT3": {
+          "answer": "no",
+          "note": ""
+        },
+        "OC1": {
+          "answer": "yes",
+          "note": "one retention screen offering other options like pausing or switching to cheaper subscription"
+        },
+        "OC2": {
+          "answer": "no",
+          "note": ""
+        },
+        "OC3": {
+          "answer": "yes",
+          "note": "on the retention screen, the cancellation button is all the way at the bottom and in secondary button, while pausing or switching to cheaper subscription options are more prominent and above"
+        },
+        "X2": {
+          "answer": "no",
+          "note": ""
+        },
+        "X4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X5": {
+          "answer": "no",
+          "note": ""
+        },
+        "SEC-note": {
+          "answer": "no",
+          "note": ""
+        }
+      },
+      "notes": "",
+      "brokenInBrowser": false,
+      "updatedAt": "2026-12-22T09:37:12.203Z"
+    },
+    "rjs867": {
+      "answers": {
+        "CS1": {
+          "answer": "no",
+          "note": ""
+        },
+        "PE1": {
+          "answer": "no",
+          "note": ""
+        },
+        "PE-note": {
+          "answer": "yes",
+          "note": "annual is pre-selected"
+        },
+        "FS1": {
+          "answer": "no",
+          "note": "",
+          "kinds": []
+        },
+        "BT1": {
+          "answer": "no",
+          "note": ""
+        },
+        "BT3": {
+          "answer": "no",
+          "note": ""
+        },
+        "X1": {
+          "answer": "no",
+          "note": ""
+        },
+        "X2": {
+          "answer": "no",
+          "note": ""
+        },
+        "X3": {
+          "answer": "no",
+          "note": ""
+        },
+        "X4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X5": {
+          "answer": "no",
+          "note": ""
+        },
+        "SEC-note": {
+          "answer": "no",
+          "note": ""
+        }
+      },
+      "notes": "",
+      "brokenInBrowser": false,
+      "updatedAt": "2026-12-22T10:36:40.581Z"
+    },
+    "hs6bxb": {
+      "answers": {
+        "CS1": {
+          "answer": "no",
+          "note": ""
+        },
+        "PE1": {
+          "answer": "no",
+          "note": ""
+        },
+        "FS1": {
+          "answer": "no",
+          "note": "",
+          "kinds": []
+        },
+        "BT2": {
+          "answer": "no",
+          "note": ""
+        },
+        "BT3": {
+          "answer": "no",
+          "note": ""
+        },
+        "X1": {
+          "answer": "no",
+          "note": ""
+        },
+        "X2": {
+          "answer": "no",
+          "note": ""
+        },
+        "X3": {
+          "answer": "no",
+          "note": ""
+        },
+        "X4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X5": {
+          "answer": "no",
+          "note": ""
+        },
+        "SEC-note": {
+          "answer": "no",
+          "note": ""
+        }
+      },
+      "notes": "",
+      "brokenInBrowser": false,
+      "updatedAt": "2026-12-22T11:30:14.855Z"
+    },
+    "382wak": {
+      "answers": {
+        "CS1": {
+          "answer": "no",
+          "note": ""
+        },
+        "PE1": {
+          "answer": "no",
+          "note": ""
+        },
+        "FS1": {
+          "answer": "no",
+          "note": "",
+          "kinds": []
+        },
+        "BT2": {
+          "answer": "no",
+          "note": ""
+        },
+        "BT3": {
+          "answer": "no",
+          "note": ""
+        },
+        "X1": {
+          "answer": "no",
+          "note": ""
+        },
+        "X2": {
+          "answer": "no",
+          "note": ""
+        },
+        "X3": {
+          "answer": "no",
+          "note": ""
+        },
+        "X4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X5": {
+          "answer": "no",
+          "note": ""
+        },
+        "SEC-note": {
+          "answer": "no",
+          "note": ""
+        }
+      },
+      "notes": "",
+      "brokenInBrowser": false,
+      "updatedAt": "2026-12-22T09:37:41.070Z"
+    },
+    "msw9kk": {
+      "answers": {
+        "CS1": {
+          "answer": "no",
+          "note": ""
+        },
+        "PE1": {
+          "answer": "no",
+          "note": ""
+        },
+        "FS1": {
+          "answer": "no",
+          "note": "",
+          "kinds": []
+        },
+        "BT2": {
+          "answer": "no",
+          "note": ""
+        },
+        "BT3": {
+          "answer": "no",
+          "note": ""
+        },
+        "X1": {
+          "answer": "no",
+          "note": ""
+        },
+        "X2": {
+          "answer": "no",
+          "note": ""
+        },
+        "X3": {
+          "answer": "no",
+          "note": ""
+        },
+        "X4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X5": {
+          "answer": "no",
+          "note": ""
+        },
+        "SEC-note": {
+          "answer": "no",
+          "note": ""
+        }
+      },
+      "notes": "",
+      "brokenInBrowser": false,
+      "updatedAt": "2026-12-22T09:38:25.638Z"
+    },
+    "2t43a2": {
+      "answers": {
+        "CS1": {
+          "answer": "no",
+          "note": ""
+        },
+        "PE1": {
+          "answer": "no",
+          "note": ""
+        },
+        "FS1": {
+          "answer": "no",
+          "note": "",
+          "kinds": []
+        },
+        "BT3": {
+          "answer": "no",
+          "note": ""
+        },
+        "OC1": {
+          "answer": "yes",
+          "note": "a retention screen appears with pausing and lite subscription option"
+        },
+        "OC2": {
+          "answer": "no",
+          "note": ""
+        },
+        "OC3": {
+          "answer": "no",
+          "note": ""
+        },
+        "X2": {
+          "answer": "no",
+          "note": ""
+        },
+        "X4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X5": {
+          "answer": "no",
+          "note": ""
+        },
+        "SEC-note": {
+          "answer": "no",
+          "note": ""
+        }
+      },
+      "notes": "",
+      "brokenInBrowser": false,
+      "updatedAt": "2026-12-22T09:39:53.121Z"
+    },
+    "f2rrtd": {
+      "answers": {
+        "CS1": {
+          "answer": "no",
+          "note": ""
+        },
+        "PE1": {
+          "answer": "no",
+          "note": ""
+        },
+        "FS1": {
+          "answer": "no",
+          "note": "",
+          "kinds": []
+        },
+        "BT3": {
+          "answer": "no",
+          "note": ""
+        },
+        "OC1": {
+          "answer": "yes",
+          "note": "a retention screen appears with other options like pause or switch to other subscription"
+        },
+        "OC2": {
+          "answer": "no",
+          "note": ""
+        },
+        "OC3": {
+          "answer": "no",
+          "note": ""
+        },
+        "X2": {
+          "answer": "no",
+          "note": ""
+        },
+        "X4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X5": {
+          "answer": "no",
+          "note": ""
+        },
+        "SEC-note": {
+          "answer": "no",
+          "note": ""
+        }
+      },
+      "notes": "",
+      "brokenInBrowser": false,
+      "updatedAt": "2026-12-22T09:42:26.039Z"
+    },
+    "pwvja2": {
+      "answers": {
+        "CS1": {
+          "answer": "no",
+          "note": ""
+        },
+        "PE1": {
+          "answer": "no",
+          "note": ""
+        },
+        "FS1": {
+          "answer": "no",
+          "note": "",
+          "kinds": []
+        },
+        "BT2": {
+          "answer": "no",
+          "note": ""
+        },
+        "BT3": {
+          "answer": "no",
+          "note": ""
+        },
+        "X1": {
+          "answer": "no",
+          "note": ""
+        },
+        "X2": {
+          "answer": "no",
+          "note": ""
+        },
+        "X3": {
+          "answer": "no",
+          "note": ""
+        },
+        "X4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X5": {
+          "answer": "no",
+          "note": ""
+        },
+        "SEC-note": {
+          "answer": "no",
+          "note": ""
+        }
+      },
+      "notes": "",
+      "brokenInBrowser": false,
+      "updatedAt": "2026-12-22T10:25:00.594Z"
+    },
+    "tnfxng": {
+      "answers": {
+        "CS1": {
+          "answer": "no",
+          "note": ""
+        },
+        "PE1": {
+          "answer": "no",
+          "note": ""
+        },
+        "PE-note": {
+          "answer": "yes",
+          "note": "the annual option is already pre-selected"
+        },
+        "FS1": {
+          "answer": "no",
+          "note": "",
+          "kinds": []
+        },
+        "BT1": {
+          "answer": "no",
+          "note": ""
+        },
+        "BT3": {
+          "answer": "no",
+          "note": ""
+        },
+        "X1": {
+          "answer": "no",
+          "note": ""
+        },
+        "X2": {
+          "answer": "no",
+          "note": ""
+        },
+        "X3": {
+          "answer": "no",
+          "note": ""
+        },
+        "X4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X5": {
+          "answer": "no",
+          "note": ""
+        },
+        "SEC-note": {
+          "answer": "no",
+          "note": ""
+        }
+      },
+      "notes": "",
+      "brokenInBrowser": false,
+      "updatedAt": "2026-12-22T10:26:05.474Z"
+    },
+    "89j5gn": {
+      "answers": {
+        "CS1": {
+          "answer": "no",
+          "note": ""
+        },
+        "PE1": {
+          "answer": "no",
+          "note": ""
+        },
+        "FS1": {
+          "answer": "no",
+          "note": "",
+          "kinds": []
+        },
+        "BT3": {
+          "answer": "no",
+          "note": ""
+        },
+        "OC1": {
+          "answer": "yes",
+          "note": "two retention screens appear with other options like pause or switch to lite"
+        },
+        "OC2": {
+          "answer": "no",
+          "note": ""
+        },
+        "OC3": {
+          "answer": "no",
+          "note": ""
+        },
+        "X2": {
+          "answer": "no",
+          "note": ""
+        },
+        "X4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X5": {
+          "answer": "no",
+          "note": ""
+        },
+        "SEC-note": {
+          "answer": "no",
+          "note": ""
+        }
+      },
+      "notes": "",
+      "brokenInBrowser": false,
+      "updatedAt": "2026-12-22T10:27:34.041Z"
+    },
+    "td8zxd": {
+      "answers": {
+        "CS1": {
+          "answer": "no",
+          "note": ""
+        },
+        "PE1": {
+          "answer": "no",
+          "note": ""
+        },
+        "PE-note": {
+          "answer": "yes",
+          "note": "monthly plan is pre-selected"
+        },
+        "FS1": {
+          "answer": "no",
+          "note": "",
+          "kinds": []
+        },
+        "BT1": {
+          "answer": "no",
+          "note": ""
+        },
+        "BT3": {
+          "answer": "no",
+          "note": ""
+        },
+        "X1": {
+          "answer": "no",
+          "note": ""
+        },
+        "X2": {
+          "answer": "no",
+          "note": ""
+        },
+        "X3": {
+          "answer": "no",
+          "note": ""
+        },
+        "X4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X5": {
+          "answer": "no",
+          "note": ""
+        },
+        "SEC-note": {
+          "answer": "no",
+          "note": ""
+        }
+      },
+      "notes": "",
+      "brokenInBrowser": false,
+      "updatedAt": "2026-12-22T10:28:23.392Z"
+    },
+    "jvf9qk": {
+      "answers": {
+        "CS1": {
+          "answer": "no",
+          "note": ""
+        },
+        "PE1": {
+          "answer": "no",
+          "note": ""
+        },
+        "PE-note": {
+          "answer": "yes",
+          "note": "monthly already selected"
+        },
+        "FS1": {
+          "answer": "no",
+          "note": "",
+          "kinds": []
+        },
+        "BT1": {
+          "answer": "no",
+          "note": ""
+        },
+        "BT3": {
+          "answer": "no",
+          "note": ""
+        },
+        "X1": {
+          "answer": "no",
+          "note": ""
+        },
+        "X2": {
+          "answer": "no",
+          "note": ""
+        },
+        "X3": {
+          "answer": "no",
+          "note": ""
+        },
+        "X4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X5": {
+          "answer": "no",
+          "note": ""
+        },
+        "SEC-note": {
+          "answer": "no",
+          "note": ""
+        }
+      },
+      "notes": "",
+      "brokenInBrowser": false,
+      "updatedAt": "2026-12-22T10:29:09.171Z"
+    },
+    "jfk2sq": {
+      "answers": {
+        "CS1": {
+          "answer": "no",
+          "note": ""
+        },
+        "PE1": {
+          "answer": "no",
+          "note": ""
+        },
+        "FS1": {
+          "answer": "no",
+          "note": "",
+          "kinds": []
+        },
+        "BT3": {
+          "answer": "no",
+          "note": ""
+        },
+        "OC1": {
+          "answer": "yes",
+          "note": "one retention screen appears with other options like pause or lite subscription"
+        },
+        "OC2": {
+          "answer": "no",
+          "note": ""
+        },
+        "OC3": {
+          "answer": "yes",
+          "note": "the confirm button is all the way to the bottom and the button is secondary, while pause and switch to lite are primary and above"
+        },
+        "X2": {
+          "answer": "no",
+          "note": ""
+        },
+        "X4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X5": {
+          "answer": "no",
+          "note": ""
+        },
+        "SEC-note": {
+          "answer": "no",
+          "note": ""
+        }
+      },
+      "notes": "",
+      "brokenInBrowser": false,
+      "updatedAt": "2026-12-22T10:31:09.072Z"
+    },
+    "am8drf": {
+      "answers": {
+        "CS1": {
+          "answer": "no",
+          "note": ""
+        },
+        "PE1": {
+          "answer": "no",
+          "note": ""
+        },
+        "PE-note": {
+          "answer": "yes",
+          "note": "monthly plan pre-selected"
+        },
+        "FS1": {
+          "answer": "no",
+          "note": "",
+          "kinds": []
+        },
+        "BT1": {
+          "answer": "no",
+          "note": ""
+        },
+        "BT3": {
+          "answer": "no",
+          "note": ""
+        },
+        "X1": {
+          "answer": "no",
+          "note": ""
+        },
+        "X2": {
+          "answer": "no",
+          "note": ""
+        },
+        "X3": {
+          "answer": "no",
+          "note": ""
+        },
+        "X4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X5": {
+          "answer": "no",
+          "note": ""
+        },
+        "SEC-note": {
+          "answer": "no",
+          "note": ""
+        }
+      },
+      "notes": "",
+      "brokenInBrowser": false,
+      "updatedAt": "2026-12-22T10:31:47.288Z"
+    },
+    "3wah4x": {
+      "answers": {
+        "CS1": {
+          "answer": "no",
+          "note": ""
+        },
+        "PE1": {
+          "answer": "no",
+          "note": ""
+        },
+        "FS1": {
+          "answer": "no",
+          "note": "",
+          "kinds": []
+        },
+        "BT2": {
+          "answer": "no",
+          "note": ""
+        },
+        "BT3": {
+          "answer": "no",
+          "note": ""
+        },
+        "X1": {
+          "answer": "no",
+          "note": ""
+        },
+        "X2": {
+          "answer": "no",
+          "note": ""
+        },
+        "X3": {
+          "answer": "no",
+          "note": ""
+        },
+        "X4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X5": {
+          "answer": "no",
+          "note": ""
+        },
+        "SEC-note": {
+          "answer": "no",
+          "note": ""
+        }
+      },
+      "notes": "",
+      "brokenInBrowser": false,
+      "updatedAt": "2026-12-22T10:32:21.988Z"
+    },
+    "gpndvz": {
+      "answers": {
+        "CS1": {
+          "answer": "no",
+          "note": ""
+        },
+        "PE1": {
+          "answer": "no",
+          "note": ""
+        },
+        "FS1": {
+          "answer": "no",
+          "note": "",
+          "kinds": []
+        },
+        "BT3": {
+          "answer": "no",
+          "note": ""
+        },
+        "OC1": {
+          "answer": "yes",
+          "note": "a retention screen, but not invasive"
+        },
+        "OC2": {
+          "answer": "no",
+          "note": ""
+        },
+        "OC3": {
+          "answer": "no",
+          "note": ""
+        },
+        "X2": {
+          "answer": "no",
+          "note": ""
+        },
+        "X4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X5": {
+          "answer": "no",
+          "note": ""
+        },
+        "SEC-note": {
+          "answer": "no",
+          "note": ""
+        }
+      },
+      "notes": "",
+      "brokenInBrowser": false,
+      "updatedAt": "2026-12-22T10:33:33.950Z"
+    },
+    "3xbt9y": {
+      "answers": {
+        "CS1": {
+          "answer": "no",
+          "note": ""
+        },
+        "PE1": {
+          "answer": "no",
+          "note": ""
+        },
+        "PE-note": {
+          "answer": "yes",
+          "note": "monthly is pre-selected"
+        },
+        "FS1": {
+          "answer": "no",
+          "note": "",
+          "kinds": []
+        },
+        "BT1": {
+          "answer": "no",
+          "note": ""
+        },
+        "BT3": {
+          "answer": "no",
+          "note": ""
+        },
+        "X1": {
+          "answer": "no",
+          "note": ""
+        },
+        "X2": {
+          "answer": "no",
+          "note": ""
+        },
+        "X3": {
+          "answer": "no",
+          "note": ""
+        },
+        "X4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X5": {
+          "answer": "no",
+          "note": ""
+        },
+        "SEC-note": {
+          "answer": "no",
+          "note": ""
+        }
+      },
+      "notes": "",
+      "brokenInBrowser": false,
+      "updatedAt": "2026-12-22T10:34:08.800Z"
+    },
+    "8rj2pj": {
+      "answers": {
+        "CS1": {
+          "answer": "no",
+          "note": ""
+        },
+        "PE1": {
+          "answer": "no",
+          "note": ""
+        },
+        "FS1": {
+          "answer": "no",
+          "note": "",
+          "kinds": []
+        },
+        "BT2": {
+          "answer": "no",
+          "note": ""
+        },
+        "BT3": {
+          "answer": "no",
+          "note": ""
+        },
+        "X1": {
+          "answer": "no",
+          "note": ""
+        },
+        "X2": {
+          "answer": "no",
+          "note": ""
+        },
+        "X3": {
+          "answer": "no",
+          "note": ""
+        },
+        "X4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X5": {
+          "answer": "no",
+          "note": ""
+        },
+        "SEC-note": {
+          "answer": "no",
+          "note": ""
+        }
+      },
+      "notes": "",
+      "brokenInBrowser": false,
+      "updatedAt": "2026-12-22T10:34:39.933Z"
+    },
+    "5m9ncf": {
+      "answers": {
+        "CS1": {
+          "answer": "no",
+          "note": ""
+        },
+        "PE1": {
+          "answer": "no",
+          "note": ""
+        },
+        "FS1": {
+          "answer": "no",
+          "note": "",
+          "kinds": []
+        },
+        "BT3": {
+          "answer": "no",
+          "note": ""
+        },
+        "OC1": {
+          "answer": "yes",
+          "note": "two retention screens appear, with options to pause or switch to lite"
+        },
+        "OC2": {
+          "answer": "no",
+          "note": ""
+        },
+        "OC3": {
+          "answer": "yes",
+          "note": "the cancel button on the first retention screen is bold and primary (other options secondary), but is shown on the bottom"
+        },
+        "X2": {
+          "answer": "no",
+          "note": ""
+        },
+        "X4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X5": {
+          "answer": "no",
+          "note": ""
+        },
+        "SEC-note": {
+          "answer": "no",
+          "note": ""
+        }
+      },
+      "notes": "",
+      "brokenInBrowser": false,
+      "updatedAt": "2026-12-22T10:36:09.931Z"
+    },
+    "kab58e": {
+      "answers": {
+        "CS1": {
+          "answer": "no",
+          "note": ""
+        },
+        "PE1": {
+          "answer": "no",
+          "note": ""
+        },
+        "FS1": {
+          "answer": "no",
+          "note": "",
+          "kinds": []
+        },
+        "BT3": {
+          "answer": "no",
+          "note": ""
+        },
+        "OC1": {
+          "answer": "yes",
+          "note": "two retention screens appear with other options like pause or switch"
+        },
+        "OC2": {
+          "answer": "no",
+          "note": ""
+        },
+        "OC3": {
+          "answer": "no",
+          "note": ""
+        },
+        "X2": {
+          "answer": "no",
+          "note": ""
+        },
+        "X4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X5": {
+          "answer": "no",
+          "note": ""
+        },
+        "SEC-note": {
+          "answer": "no",
+          "note": ""
+        }
+      },
+      "notes": "",
+      "brokenInBrowser": false,
+      "updatedAt": "2026-12-22T10:38:39.346Z"
+    },
+    "rjtutq": {
+      "answers": {
+        "CS1": {
+          "answer": "no",
+          "note": ""
+        },
+        "PE1": {
+          "answer": "no",
+          "note": ""
+        },
+        "PE-note": {
+          "answer": "yes",
+          "note": "monthly is pre-selected"
+        },
+        "FS1": {
+          "answer": "no",
+          "note": "",
+          "kinds": []
+        },
+        "BT1": {
+          "answer": "no",
+          "note": ""
+        },
+        "BT3": {
+          "answer": "no",
+          "note": ""
+        },
+        "X1": {
+          "answer": "no",
+          "note": ""
+        },
+        "X2": {
+          "answer": "no",
+          "note": ""
+        },
+        "X3": {
+          "answer": "no",
+          "note": ""
+        },
+        "X4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X5": {
+          "answer": "no",
+          "note": ""
+        },
+        "SEC-note": {
+          "answer": "no",
+          "note": ""
+        }
+      },
+      "notes": "",
+      "brokenInBrowser": false,
+      "updatedAt": "2026-12-22T10:39:16.331Z"
+    },
+    "sqe34b": {
+      "answers": {
+        "CS1": {
+          "answer": "no",
+          "note": ""
+        },
+        "PE1": {
+          "answer": "no",
+          "note": ""
+        },
+        "PE-note": {
+          "answer": "yes",
+          "note": "monthly pre-selected"
+        },
+        "FS1": {
+          "answer": "no",
+          "note": "",
+          "kinds": []
+        },
+        "BT1": {
+          "answer": "no",
+          "note": ""
+        },
+        "BT3": {
+          "answer": "no",
+          "note": ""
+        },
+        "X1": {
+          "answer": "no",
+          "note": ""
+        },
+        "X2": {
+          "answer": "no",
+          "note": ""
+        },
+        "X3": {
+          "answer": "no",
+          "note": ""
+        },
+        "X4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X5": {
+          "answer": "no",
+          "note": ""
+        },
+        "SEC-note": {
+          "answer": "no",
+          "note": ""
+        }
+      },
+      "notes": "",
+      "brokenInBrowser": false,
+      "updatedAt": "2026-12-22T10:39:50.316Z"
+    },
+    "46z2x8": {
+      "answers": {
+        "CS1": {
+          "answer": "no",
+          "note": ""
+        },
+        "PE1": {
+          "answer": "no",
+          "note": ""
+        },
+        "FS1": {
+          "answer": "no",
+          "note": "",
+          "kinds": []
+        },
+        "BT2": {
+          "answer": "no",
+          "note": ""
+        },
+        "BT3": {
+          "answer": "no",
+          "note": ""
+        },
+        "X1": {
+          "answer": "no",
+          "note": ""
+        },
+        "X2": {
+          "answer": "no",
+          "note": ""
+        },
+        "X3": {
+          "answer": "no",
+          "note": ""
+        },
+        "X4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X5": {
+          "answer": "no",
+          "note": ""
+        },
+        "SEC-note": {
+          "answer": "no",
+          "note": ""
+        }
+      },
+      "notes": "",
+      "brokenInBrowser": false,
+      "updatedAt": "2026-12-22T10:55:15.937Z"
+    },
+    "cv4k2n": {
+      "answers": {
+        "CS1": {
+          "answer": "no",
+          "note": ""
+        },
+        "PE1": {
+          "answer": "no",
+          "note": ""
+        },
+        "FS1": {
+          "answer": "no",
+          "note": "",
+          "kinds": []
+        },
+        "BT3": {
+          "answer": "no",
+          "note": ""
+        },
+        "OC1": {
+          "answer": "yes",
+          "note": "one retention screen with other options appears"
+        },
+        "OC2": {
+          "answer": "no",
+          "note": ""
+        },
+        "OC3": {
+          "answer": "yes",
+          "note": "the confirm button on the retention screen is to the bottom and secondary button (unlike pause or switch with primary buttons)"
+        },
+        "X2": {
+          "answer": "no",
+          "note": ""
+        },
+        "X4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X5": {
+          "answer": "no",
+          "note": ""
+        },
+        "SEC-note": {
+          "answer": "no",
+          "note": ""
+        }
+      },
+      "notes": "",
+      "brokenInBrowser": false,
+      "updatedAt": "2026-12-22T11:26:51.605Z"
+    },
+    "t2w2me": {
+      "answers": {
+        "CS1": {
+          "answer": "no",
+          "note": ""
+        },
+        "PE1": {
+          "answer": "no",
+          "note": ""
+        },
+        "PE-note": {
+          "answer": "yes",
+          "note": "monthly plan pre-selected"
+        },
+        "FS1": {
+          "answer": "no",
+          "note": "",
+          "kinds": []
+        },
+        "BT1": {
+          "answer": "no",
+          "note": ""
+        },
+        "BT3": {
+          "answer": "no",
+          "note": ""
+        },
+        "X1": {
+          "answer": "no",
+          "note": ""
+        },
+        "X2": {
+          "answer": "no",
+          "note": ""
+        },
+        "X3": {
+          "answer": "no",
+          "note": ""
+        },
+        "X4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X5": {
+          "answer": "no",
+          "note": ""
+        },
+        "SEC-note": {
+          "answer": "no",
+          "note": ""
+        }
+      },
+      "notes": "",
+      "brokenInBrowser": false,
+      "updatedAt": "2026-12-22T11:29:45.389Z"
+    },
+    "9v9jxr": {
+      "answers": {
+        "CS1": {
+          "answer": "no",
+          "note": ""
+        },
+        "PE1": {
+          "answer": "no",
+          "note": ""
+        },
+        "FS1": {
+          "answer": "no",
+          "note": "",
+          "kinds": []
+        },
+        "BT2": {
+          "answer": "no",
+          "note": ""
+        },
+        "BT3": {
+          "answer": "no",
+          "note": ""
+        },
+        "X1": {
+          "answer": "no",
+          "note": ""
+        },
+        "X2": {
+          "answer": "no",
+          "note": ""
+        },
+        "X3": {
+          "answer": "no",
+          "note": ""
+        },
+        "X4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X5": {
+          "answer": "no",
+          "note": ""
+        },
+        "SEC-note": {
+          "answer": "no",
+          "note": ""
+        }
+      },
+      "notes": "",
+      "brokenInBrowser": false,
+      "updatedAt": "2026-12-22T11:30:48.276Z"
+    }
+  }
+}
