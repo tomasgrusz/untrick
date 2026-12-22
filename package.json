@@ -14,7 +14,8 @@
     "bench": "tsx benchmark/run.ts",
     "render": "tsx benchmark/render.ts",
     "anonymize": "tsx benchmark/anonymize.ts",
-    "score": "tsx benchmark/score.ts"
+    "score": "tsx benchmark/score.ts",
+    "summarize": "tsx benchmark/summarize.ts"
   },
   "devDependencies": {
     "@types/jsdom": "28.0.3",
