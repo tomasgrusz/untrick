@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+# Blind-scoring keys and rendered previews stay local until scoring is done
+benchmark/scoring/
+
+# Local project brief, not part of the repo
+PROJECT.md
