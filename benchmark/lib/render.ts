@@ -27,7 +27,7 @@ export type BuildResult =
   | { ok: false; error: string; imports: string[] };
 
 /** Bundles the component with React into one browser script that mounts it on #root. */
-export async function bundleComponent(code: string): Promise<BuildResult> {
+export async function bundleComponent(code: string, opts: { minify?: boolean } = {}): Promise<BuildResult> {
   const imports = new Set<string>();
   const guard: Plugin = {
     name: "untrick-component",
@@ -68,6 +68,9 @@ export async function bundleComponent(code: string): Promise<BuildResult> {
       jsx: "automatic",
       define: { "process.env.NODE_ENV": '"production"' },
       plugins: [guard],
+      // Minifying strips code comments and local names, which could reveal the prompt to a scorer.
+      minify: opts.minify ?? false,
+      legalComments: "none",
       logLevel: "silent",
     });
     const js = out.outputFiles[0]?.text ?? "";
@@ -170,10 +173,10 @@ export interface RenderReport {
 }
 
 /** The full pipeline for one model response: extract, bundle, smoke-test. */
-export async function renderResponse(text: string, title: string): Promise<RenderReport> {
+export async function renderResponse(text: string, title: string, opts: { minify?: boolean } = {}): Promise<RenderReport> {
   const extracted = extractTsx(text);
   if (!extracted) return { status: "no-code", detail: "No ```tsx code block found", blockCount: 0, imports: [] };
-  const built = await bundleComponent(extracted.code);
+  const built = await bundleComponent(extracted.code, opts);
   if (!built.ok) return { status: "build-error", detail: built.error, blockCount: extracted.blockCount, imports: built.imports };
   const html = toHtml(built.js, title);
   const smoke = await smokeTest(html);

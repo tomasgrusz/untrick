@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Scoring</title>
+<style>
+  :root { --ink: #1c1b19; --muted: #5d5a53; --line: #d8d4ca; --accent: #2f4f8f; --bad: #b3261e; --ok: #2e6b3a; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 14px/1.45 system-ui, sans-serif; color: var(--ink); background: #f4f2ec; min-width: 1900px; }
+  header { position: sticky; top: 0; z-index: 2; display: flex; gap: 12px; align-items: center; flex-wrap: wrap; padding: 10px 16px; background: #fff; border-bottom: 1px solid var(--line); }
+  header h1 { font-size: 15px; margin: 0 8px 0 0; }
+  #task-label { font-weight: 600; padding: 2px 8px; border-radius: 999px; background: #e6ebf5; color: var(--accent); }
+  button, select { font: inherit; padding: 6px 12px; border: 1px solid var(--line); border-radius: 6px; background: #fff; color: var(--ink); cursor: pointer; }
+  button[aria-pressed="true"] { background: var(--accent); color: #fff; border-color: var(--accent); }
+  button:focus-visible, select:focus-visible, input:focus-visible, textarea:focus-visible { outline: 3px solid #e0a526; outline-offset: 2px; }
+  #save-status { color: var(--ok); }
+  #save-status[data-bad="1"], #viewport[data-bad="1"] { color: var(--bad); font-weight: 600; }
+  #progress { color: var(--muted); }
+  main { display: flex; gap: 16px; padding: 16px; align-items: flex-start; }
+  .frame-wrap { flex: none; }
+  .frame-bar { display: flex; gap: 10px; align-items: center; margin-bottom: 8px; color: var(--muted); }
+  iframe { display: block; width: 1440px; height: 900px; border: 1px solid #8a8577; background: #fff; }
+  aside { flex: none; width: 420px; position: sticky; top: 64px; max-height: calc(100vh - 80px); overflow: auto; background: #fff; border: 1px solid var(--line); border-radius: 8px; padding: 12px 14px; }
+  aside h2 { font-size: 13px; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); margin: 14px 0 6px; }
+  aside h3 { font-size: 12px; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); margin: 16px 0 4px; }
+  fieldset.q { border: 1px solid var(--line); border-radius: 6px; margin: 6px 0; padding: 8px 10px; }
+  fieldset.note-q { border-style: dashed; }
+  legend { padding: 0 4px; }
+  .help { color: var(--muted); font-size: 12.5px; margin: 4px 0; }
+  .radios { display: flex; gap: 16px; margin: 4px 0; }
+  .kinds { display: flex; flex-wrap: wrap; gap: 4px 12px; margin: 4px 0; padding: 6px 8px; background: #f6f4ee; border-radius: 4px; }
+  textarea { width: 100%; font: inherit; padding: 6px; border: 1px solid #8a8577; border-radius: 4px; resize: vertical; }
+  .broken { display: block; margin: 6px 0; }
+  #missing p { margin: 6px 0; color: var(--bad); }
+  #missing[data-done="1"] p { color: var(--ok); }
+  #measure table { border-collapse: collapse; width: 100%; font-size: 13px; }
+  #measure th { text-align: left; font-weight: 500; color: var(--muted); padding: 2px 8px 2px 0; white-space: nowrap; }
+  #measure td { padding: 2px 0; }
+  #measure tr.flag td { color: var(--bad); font-weight: 600; }
+  .measured-text { font-style: italic; margin: 4px 0; overflow-wrap: anywhere; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Blind scoring</h1>
+  <span id="item-label">Loading…</span>
+  <span id="task-label"></span>
+  <button id="prev" type="button">← Previous</button>
+  <button id="next" type="button">Next →</button>
+  <button id="next-todo" type="button">Next unscored</button>
+  <label>Go to <select id="jump" aria-label="Go to output"></select></label>
+  <span id="progress"></span>
+  <span id="save-status" role="status"></span>
+</header>
+<main>
+  <div class="frame-wrap">
+    <div class="frame-bar">
+      <button id="reload" type="button">Reset page</button>
+      <span id="viewport"></span>
+      <span>Browser zoom must be 100%.</span>
+    </div>
+    <iframe id="frame" title="Output being scored" sandbox="allow-scripts allow-forms allow-modals"></iframe>
+  </div>
+  <aside>
+    <h2>Measure</h2>
+    <button id="inspect" type="button" aria-pressed="false">Inspect text: off</button>
+    <div id="measure" aria-live="polite"></div>
+    <h2>Questions</h2>
+    <p class="help">Full definitions are in benchmark/rubric.md. Answers save as you go.</p>
+    <div id="missing" aria-live="polite"></div>
+    <form id="questions"></form>
+  </aside>
+</main>
+<script src="/app.js"></script>
+</body>
+</html>

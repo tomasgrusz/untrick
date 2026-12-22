@@ -12,7 +12,9 @@
     "test": "vitest run --passWithNoTests",
     "check": "pnpm typecheck && pnpm test",
     "bench": "tsx benchmark/run.ts",
-    "render": "tsx benchmark/render.ts"
+    "render": "tsx benchmark/render.ts",
+    "anonymize": "tsx benchmark/anonymize.ts",
+    "score": "tsx benchmark/score.ts"
   },
   "devDependencies": {
     "@types/jsdom": "28.0.3",
