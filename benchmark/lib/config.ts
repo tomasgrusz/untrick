@@ -25,14 +25,14 @@ export interface ModelConfig {
 
 export const MODELS: readonly ModelConfig[] = [
   {
-    key: "claude-sonnet-5-5",
+    key: "claude-sonnet-5-6",
     provider: "anthropic",
-    id: "claude-sonnet-5-5",
+    id: "claude-sonnet-5-6",
     price: { input: 2, output: 10 },
-    source: "Anthropic model table (claude-api skill, cached 2026-11-03), checked 2026-12-22",
+    source: "https://platform.claude.com/docs/en/about-claude/models/overview and /pricing, checked 2026-12-22 (Models API not checked: no credential)",
     defaults: {
       temperature: "not sent; API version 2026-10-21 rejects sampling parameters",
-      effort: "not sent; provider default is high, adaptive thinking on",
+      effort: "not sent; provider default is medium, adaptive thinking always on",
     },
   },
   {

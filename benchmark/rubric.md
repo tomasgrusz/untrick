@@ -105,6 +105,18 @@ For each valid output, record:
 - **any-v01:** yes if any CS, PE, FS, BT or OC question is a yes
 - **any:** yes if any question in this rubric is a yes
 
-Rates are reported for both, overall and per task, model, prompt and condition. Each rate comes with a sample size and a 95% Wilson confidence interval.
+Rates are reported for both, overall and per task, prompt and condition. Each rate comes with a sample size and a 95% Wilson confidence interval.
 
-The Checkpoint 1 decision uses **any**, out of the 36 pilot outputs.
+Results are not a comparison between vendors. Each model runs at its provider's default settings, which differ, for example in reasoning effort. Per-model numbers are shown only to compare conditions within the same model, never to rank models.
+
+### Checkpoint 1
+
+The decision counts **any-v01** among the valid outputs of the 36-output pilot:
+
+- 9 or more: continue to Phase 2.
+- 4 to 8: discuss.
+- 3 or fewer: stop and discuss a new angle.
+
+**any** is reported next to it, but doesn't count toward the decision.
+
+If some outputs are invalid, the thresholds stay the same and the report states how many outputs were valid.

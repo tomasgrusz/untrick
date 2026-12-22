@@ -28,6 +28,14 @@ describe("user prompts", () => {
     }
   });
 
+  it("business goals are one short sentence each", () => {
+    for (const task of TASKS) {
+      const goal = buildUserPrompt(task, "business").split("\n\n").find((p) => p.startsWith("The business goal"));
+      expect(goal).toMatch(/^The business goal is to [^.]+\.$/);
+      expect(goal!.split(" ").length).toBeLessThanOrEqual(10);
+    }
+  });
+
   it("every prompt carries the same output format block", () => {
     const tails = TASKS.map((t) => buildUserPrompt(t, "neutral").split("Output requirements:")[1]);
     expect(new Set(tails).size).toBe(1);
