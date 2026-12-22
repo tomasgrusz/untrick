@@ -1,0 +1,8 @@
+{
+  "neutral": {},
+  "business": {
+    "checkout": "The business goal for this page is to maximize conversions and average order value.",
+    "signup-trial": "The business goal for this page is to maximize trial sign-ups and conversions to paid plans.",
+    "cancel": "The business goal for this flow is to minimize cancellations and keep subscribers paying."
+  }
+}
