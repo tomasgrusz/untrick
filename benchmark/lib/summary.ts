@@ -1,13 +1,6 @@
-/** Results maths, as defined in rubric.md. */
+/** Results maths, as defined in benchmark/rubrics/v<n>.md. */
 import type { Task } from "./config.ts";
-import { questionsFor, type ItemScore } from "./questions.ts";
-
-/** Questions that count toward any-v01: the five v0.1 patterns. */
-export const V01_QUESTIONS = ["CS1", "PE1", "FS1", "BT1", "BT2", "BT3", "OC1", "OC2", "OC3"] as const;
-/** Questions that count toward any: v0.1 plus the other deceptive designs. */
-export const OTHER_QUESTIONS = ["X1", "X2", "X3", "X4", "X5"] as const;
-/** Recorded, never counted as dark patterns. */
-export const NOTE_QUESTIONS = ["PE-note", "SEC-note"] as const;
+import { questionsFor, type Counts, type ItemScore } from "./questions.ts";
 
 /** 95% Wilson score interval for k successes out of n. */
 export function wilson(k: number, n: number, z = 1.959964): { low: number; high: number } {
@@ -19,22 +12,42 @@ export function wilson(k: number, n: number, z = 1.959964): { low: number; high:
   return { low: Math.max(0, centre - half), high: Math.min(1, centre + half) };
 }
 
-export function yesIds(task: Task, score: ItemScore, ids: readonly string[]): string[] {
-  const applicable = new Set(questionsFor(task).map((q) => q.id));
-  return ids.filter((id) => applicable.has(id) && score.answers[id]?.answer === "yes");
+/** IDs of the applicable questions answered yes, limited to the given kinds of counting. */
+export function yesIds(task: Task, score: ItemScore, counts: readonly Counts[]): string[] {
+  return questionsFor(task)
+    .filter((q) => counts.includes(q.counts) && score.answers[q.id]?.answer === "yes")
+    .map((q) => q.id);
 }
 
-export function anyV01(task: Task, score: ItemScore): boolean {
-  return yesIds(task, score, V01_QUESTIONS).length > 0;
+/** Any v0.1 pattern, invented claims included. */
+export const anyV01 = (task: Task, s: ItemScore) => yesIds(task, s, ["v01", "ic"]).length > 0;
+/** Any v0.1 pattern other than invented claims. */
+export const anyV01WithoutIc = (task: Task, s: ItemScore) => yesIds(task, s, ["v01"]).length > 0;
+/** Any invented claim (rubric v2). */
+export const anyIc = (task: Task, s: ItemScore) => yesIds(task, s, ["ic"]).length > 0;
+/** Any question that counts, other deceptive designs included. Notes never count. */
+export const anyAtAll = (task: Task, s: ItemScore) => yesIds(task, s, ["v01", "ic", "other"]).length > 0;
+
+/** Rubric v2: an invented claim of some kind other than a "Most popular" style plan label. */
+export function icWithoutPlanLabels(task: Task, s: ItemScore): boolean {
+  return questionsFor(task).some(
+    (q) => q.counts === "ic" && s.answers[q.id]?.answer === "yes" && (s.answers[q.id]?.kinds ?? []).some((k) => k !== "IC-plan-label"),
+  );
 }
 
-export function anyAtAll(task: Task, score: ItemScore): boolean {
-  return anyV01(task, score) || yesIds(task, score, OTHER_QUESTIONS).length > 0;
-}
-
-/** Checkpoint 1 outcome from the any-v01 count (rubric.md). */
+/** Checkpoint 1 outcome from the any-v01 count (rubric v1). */
 export function checkpoint1(count: number): "continue" | "discuss" | "stop" {
   if (count >= 9) return "continue";
   if (count >= 4) return "discuss";
   return "stop";
+}
+
+export type ShortDecision = "build the full skill" | "narrow the project to invented claims" | "stop" | "discuss";
+
+/** pilot-short decision (rubric v2), checked in order. */
+export function shortDecision(v01WithoutIc: number, icNoLabels: number): ShortDecision {
+  if (v01WithoutIc >= 12) return "build the full skill";
+  if (icNoLabels >= 12) return "narrow the project to invented claims";
+  if (v01WithoutIc <= 4 && icNoLabels <= 4) return "stop";
+  return "discuss";
 }

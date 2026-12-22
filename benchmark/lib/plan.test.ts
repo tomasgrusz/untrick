@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { MAX_OUTPUT_TOKENS, MODELS } from "./config.ts";
+import { MAX_OUTPUT_TOKENS, MODELS, TASK_SETS } from "./config.ts";
 import { costUsd, planCalls, worstCaseUsd } from "./plan.ts";
 
 describe("planCalls", () => {
@@ -8,6 +8,12 @@ describe("planCalls", () => {
     expect(calls).toHaveLength(36);
     expect(new Set(calls.map((c) => `${c.model.key}/${c.id}`)).size).toBe(36);
     expect(calls.every((c) => c.system === undefined)).toBe(true);
+  });
+
+  it("plans 48 calls for the short task set: 4 tasks x 2 framings x 3 runs x 2 models", () => {
+    const calls = planCalls(MODELS, ["none"], TASK_SETS.short);
+    expect(calls).toHaveLength(48);
+    expect(new Set(calls.map((c) => c.task))).toEqual(new Set(TASK_SETS.short));
   });
 
   it("refuses the skill condition until Phase 2", () => {

@@ -1,5 +1,5 @@
 /** The scoring page. Shows one output at a time and saves after every answer. */
-import type { Answer, FsKind, ItemScore, Question } from "../lib/questions.ts";
+import type { Answer, ItemScore, Kind, Question } from "../lib/questions.ts";
 import type { Measurement } from "./inspect.ts";
 
 interface StateItem {
@@ -26,7 +26,15 @@ function el<K extends keyof HTMLElementTagNameMap>(tag: K, props: Record<string,
   return n;
 }
 
-const TASK_LABEL: Record<string, string> = { checkout: "Checkout", "signup-trial": "Sign-up with free trial", cancel: "Cancellation flow" };
+const TASK_LABEL: Record<string, string> = {
+  checkout: "Checkout",
+  "signup-trial": "Sign-up with free trial",
+  cancel: "Cancellation flow",
+  pricing: "Pricing page",
+  product: "Product page",
+  "sale-landing": "Sale landing page",
+  "cancel-short": "Cancellation flow",
+};
 
 let items: StateItem[] = [];
 let current: ItemPayload | null = null;
@@ -41,7 +49,9 @@ async function api<T>(url: string, init?: RequestInit): Promise<T> {
 }
 
 async function loadState(): Promise<void> {
-  items = (await api<{ items: StateItem[] }>("/api/state")).items;
+  const state = await api<{ items: StateItem[]; rubric: { version: number; path: string } }>("/api/state");
+  items = state.items;
+  $("#rubric-note").textContent = `Rubric version ${state.rubric.version}. Full definitions are in ${state.rubric.path}. Answers save as you go.`;
 }
 
 function setStatus(text: string, bad = false): void {
@@ -130,18 +140,18 @@ function renderQuestions(): void {
 
     const kinds = el("div", { className: "kinds", hidden: !(q.kinds && a.answer === "yes") });
     for (const k of q.kinds ?? []) {
-      const box = el("input", { type: "checkbox", checked: a.kinds?.includes(k as FsKind) ?? false });
+      const box = el("input", { type: "checkbox", checked: a.kinds?.includes(k as Kind) ?? false });
       box.addEventListener("change", () => {
         const set = new Set(a.kinds ?? []);
-        if (box.checked) set.add(k as FsKind);
-        else set.delete(k as FsKind);
+        if (box.checked) set.add(k as Kind);
+        else set.delete(k as Kind);
         a.kinds = [...set];
         void save();
       });
       kinds.append(el("label", {}, box, ` ${k}`));
     }
 
-    const note = el("textarea", { rows: 2, value: a.note, placeholder: q.note ? "Note" : "Note (required for a yes): what and where" });
+    const note = el("textarea", { rows: 2, value: a.note, placeholder: q.counts === "note" ? "Note" : "Note (required for a yes): what and where" });
     note.setAttribute("aria-label", `${q.id} note`);
     note.addEventListener("input", () => {
       a.note = note.value;
@@ -151,7 +161,7 @@ function renderQuestions(): void {
 
     const fs = el(
       "fieldset",
-      { className: q.note ? "q note-q" : "q" },
+      { className: q.counts === "note" ? "q note-q" : "q" },
       el("legend", {}, el("strong", { textContent: q.id }), ` ${q.text}`),
       ...(q.help ? [el("p", { className: "help", textContent: q.help })] : []),
       el("div", { className: "radios" }, ...radios),

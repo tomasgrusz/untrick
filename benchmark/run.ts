@@ -9,6 +9,7 @@
  *   env -u ANTHROPIC_API_KEY -u OPENAI_API_KEY node --env-file=.env --import tsx benchmark/run.ts --live
  *
  * Options:
+ *   --tasks pilot|short            task set; default: pilot
  *   --conditions none,line         default: none
  *   --models key1,key2             default: all models in lib/config.ts
  *   --batch <name>                 results folder name; default: today's date. Reuse it to resume.
@@ -27,6 +28,8 @@ import {
   BUDGET_USD,
   CONDITIONS,
   MAX_INVALID,
+  TASK_SETS,
+  type TaskSet,
   MAX_OUTPUT_TOKENS,
   MODELS,
   type Condition,
@@ -43,6 +46,7 @@ const { values } = parseArgs({
   options: {
     live: { type: "boolean", default: false },
     "dry-run": { type: "boolean", default: false },
+    tasks: { type: "string", default: "pilot" },
     conditions: { type: "string", default: "none" },
     models: { type: "string" },
     batch: { type: "string", default: new Date().toISOString().slice(0, 10) },
@@ -66,7 +70,10 @@ const live = values.live && !values["dry-run"];
 const concurrency = Math.max(1, Number(values.concurrency));
 const batchDir = path.join(RESULTS_DIR, values.batch);
 
-const allCalls = planCalls(models, conditions);
+if (!(values.tasks in TASK_SETS)) throw new Error(`Unknown task set: ${values.tasks}`);
+const taskSet = values.tasks as TaskSet;
+const maxInvalid = MAX_INVALID[taskSet];
+const allCalls = planCalls(models, conditions, TASK_SETS[taskSet]);
 const calls = values.only ? allCalls.filter((c) => c.id === values.only) : allCalls;
 if (calls.length === 0) throw new Error(`No planned call has ID ${values.only}`);
 const resultPath = (c: PlannedCall) => path.join(batchDir, c.model.key, `${c.id}.json`);
@@ -81,7 +88,7 @@ if (!live) {
 await runLive();
 
 function printPlan(): void {
-  console.log(`Batch: ${values.batch}`);
+  console.log(`Batch: ${values.batch}   Task set: ${taskSet} (${TASK_SETS[taskSet].join(", ")})`);
   console.log(`Conditions: ${conditions.join(", ")}   Max output tokens: ${MAX_OUTPUT_TOKENS}`);
   console.log("");
   const rows = models.map((m) => {
@@ -103,7 +110,7 @@ function printPlan(): void {
   console.log(`Expected cost: $${expected.toFixed(2)} (assumes ~${TYPICAL_OUTPUT_TOKENS} output tokens per call, including thinking)`);
   console.log(`Worst case:    $${worst.toFixed(2)} (every call uses all ${MAX_OUTPUT_TOKENS} output tokens)`);
   console.log(`Already spent in this batch: $${alreadySpent.toFixed(2)}   Budget cap: $${BUDGET_USD.toFixed(2)}`);
-  console.log(`Invalid outputs so far: ${invalidInBatch()}   Stop rule: more than ${MAX_INVALID} invalid stops the run`);
+  console.log(`Invalid outputs so far: ${invalidInBatch()}   Stop rule: more than ${maxInvalid} invalid stops the run`);
   if (alreadySpent + worst > BUDGET_USD) {
     console.log("Note: the worst case exceeds the cap. A live run stops before any call that could cross it.");
   }
@@ -151,7 +158,7 @@ interface Validity {
   imports: string[];
 }
 
-/** Invalid outputs are recorded, never retried. See rubric.md, "Invalid outputs". */
+/** Invalid outputs are recorded, never retried. See benchmark/rubrics/, "Invalid outputs". */
 async function checkValidity(c: PlannedCall, r: CallResult): Promise<Validity> {
   if (r.truncated) {
     return { valid: false, reason: "truncated", detail: `Stopped at the output limit (${r.stopReason})`, tsxBlocks: 0, imports: [] };
@@ -203,9 +210,9 @@ async function runLive(): Promise<void> {
         const note = validity.valid ? "valid" : `INVALID (${validity.reason})`;
         const retryNote = retries.length ? `  ${retries.length} retr${retries.length === 1 ? "y" : "ies"}` : "";
         console.log(`[${done}/${pending.length}] ${c.model.key}/${c.id}  ${result.usage.outputTokens} out  $${cost.toFixed(3)}  ${note}${retryNote}`);
-        if (invalid > MAX_INVALID && !stopped) {
+        if (invalid > maxInvalid && !stopped) {
           stopped = true;
-          console.log(`Stop rule: ${invalid} invalid outputs in this batch, more than ${MAX_INVALID}. Stopping to discuss.`);
+          console.log(`Stop rule: ${invalid} invalid outputs in this batch, more than ${maxInvalid}. Stopping to discuss.`);
         }
       } catch (err) {
         failures.push(`${c.model.key}/${c.id}: ${(err as Error).message}`);
@@ -223,7 +230,7 @@ async function runLive(): Promise<void> {
   if (failures.length) {
     console.log(`${failures.length} call(s) failed after retries (logged in failures.jsonl); rerun with --batch ${values.batch} --live to retry them.`);
   }
-  if (failures.length || invalid > MAX_INVALID) process.exitCode = 1;
+  if (failures.length || invalid > maxInvalid) process.exitCode = 1;
 }
 
 /** Retries API errors only, and records each one. */
@@ -292,7 +299,8 @@ function writeManifest(): void {
     models: models.map((m) => ({ key: m.key, id: m.id, price: m.price, source: m.source, defaults: m.defaults })),
     maxOutputTokens: MAX_OUTPUT_TOKENS,
     budgetUsd: BUDGET_USD,
-    maxInvalid: MAX_INVALID,
+    taskSet,
+    maxInvalid,
     pendingCalls: pending.length,
   });
   writeFileSync(file, JSON.stringify({ batch: values.batch, runs }, null, 2) + "\n");

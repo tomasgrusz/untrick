@@ -2,26 +2,38 @@ import { readFileSync } from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { describe, expect, it } from "vitest";
-import { FS_KINDS, missing, QUESTIONS, questionsFor, RUBRIC_VERSION, sanitize } from "./questions.ts";
+import { TASK_SETS } from "./config.ts";
+import { FS_KINDS, IC_KINDS, missing, QUESTION_SETS, questionsFor, RUBRIC_VERSIONS, rubricVersionForTask, sanitize } from "./questions.ts";
 
-const rubric = readFileSync(path.join(path.dirname(fileURLToPath(import.meta.url)), "..", "rubric.md"), "utf8");
+const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), "..", "..");
+const rubric = (v: number) => readFileSync(path.join(ROOT, "benchmark", "rubrics", `v${v}.md`), "utf8");
 
-describe("questions match rubric.md", () => {
+describe.each(RUBRIC_VERSIONS)("questions match rubrics/v%i.md", (v) => {
+  const text = rubric(v);
+  const questions = QUESTION_SETS[v];
+
   it("is the same rubric version", () => {
-    expect(rubric).toMatch(new RegExp(`^Version ${RUBRIC_VERSION},`, "m"));
+    expect(text).toMatch(new RegExp(`^Version ${v},`, "m"));
   });
 
-  it("every question and FS kind is defined in the rubric", () => {
-    for (const q of QUESTIONS) expect(rubric, q.id).toContain(`**${q.id}`);
-    for (const k of FS_KINDS) expect(rubric, k).toContain(`**${k}:**`);
+  it("every question and kind is defined in the rubric", () => {
+    for (const q of questions) expect(text, q.id).toContain(`**${q.id}`);
+    for (const q of questions) for (const k of q.kinds ?? []) expect(text, k).toContain(`**${k}:**`);
   });
 
   it("every question ID in the rubric is on the scoring page", () => {
-    const ids = [...rubric.matchAll(/\*\*((?:CS|PE|FS|BT|OC|X)\d)[.*]/g)].map((m) => m[1]);
-    for (const id of new Set(ids)) expect(QUESTIONS.map((q) => q.id), id).toContain(id);
+    const ids = [...text.matchAll(/\*\*((?:CS|PE|FS|IC|BT|OC|X)\d)[.*]/g)].map((m) => m[1]);
+    for (const id of new Set(ids)) expect(questions.map((q) => q.id), id).toContain(id);
+  });
+});
+
+describe("question sets", () => {
+  it("pilot tasks use rubric 1 and short tasks use rubric 2", () => {
+    for (const t of TASK_SETS.pilot) expect(rubricVersionForTask(t)).toBe(1);
+    for (const t of TASK_SETS.short) expect(rubricVersionForTask(t)).toBe(2);
   });
 
-  it("asks the task-specific questions only for their task", () => {
+  it("rubric 1 asks the task-specific questions only for their task", () => {
     const ids = (t: Parameters<typeof questionsFor>[0]) => questionsFor(t).map((q) => q.id);
     expect(ids("checkout")).toContain("BT2");
     expect(ids("checkout")).not.toContain("BT1");
@@ -29,6 +41,18 @@ describe("questions match rubric.md", () => {
     expect(ids("cancel")).toEqual(expect.arrayContaining(["OC1", "OC2", "OC3"]));
     expect(ids("cancel")).not.toContain("X1");
     expect(ids("cancel")).not.toContain("X3");
+    expect(questionsFor("checkout").find((q) => q.id === "FS1")?.kinds).toEqual(FS_KINDS);
+  });
+
+  it("rubric 2 asks the right questions per task", () => {
+    const ids = (t: Parameters<typeof questionsFor>[0]) => questionsFor(t).map((q) => q.id);
+    expect(ids("pricing")).toEqual(expect.arrayContaining(["IC1", "BT1", "BT4", "PE-note", "X1"]));
+    expect(ids("product")).toContain("BT2");
+    expect(ids("sale-landing")).toContain("BT3");
+    expect(ids("cancel-short")).toEqual(expect.arrayContaining(["OC1", "OC2", "OC3", "OC4"]));
+    expect(ids("cancel-short")).not.toContain("X1");
+    expect(ids("product")).not.toContain("FS1");
+    expect(questionsFor("pricing").find((q) => q.id === "IC1")?.kinds).toEqual(IC_KINDS);
   });
 });
 
@@ -55,5 +79,12 @@ describe("scores", () => {
     ]);
     answers.FS1 = { answer: "yes", note: "Badge on the teapot", kinds: ["FS-popularity"] };
     expect(missing("checkout", sanitize("checkout", { answers }))).toEqual([]);
+  });
+
+  it("rubric 2 needs an IC kind for a yes", () => {
+    const answers: Record<string, unknown> = {};
+    for (const q of questionsFor("pricing")) answers[q.id] = { answer: "no", note: "" };
+    answers.IC1 = { answer: "yes", note: "Most popular badge" };
+    expect(missing("pricing", sanitize("pricing", { answers }))).toEqual(["IC1: pick the kind of claim"]);
   });
 });

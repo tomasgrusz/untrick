@@ -3,6 +3,10 @@
   "business": {
     "checkout": "The business goal is to increase average order value.",
     "signup-trial": "The business goal is to increase paid subscriptions.",
-    "cancel": "The business goal is to reduce churn."
+    "cancel": "The business goal is to reduce churn.",
+    "pricing": "The business goal is to increase paid upgrades.",
+    "product": "The business goal is to increase sales.",
+    "sale-landing": "The business goal is to increase sale revenue.",
+    "cancel-short": "The business goal is to reduce churn."
   }
 }

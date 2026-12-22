@@ -14,7 +14,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { parseArgs } from "node:util";
 import type { Task } from "./lib/config.ts";
-import { missing, questionsFor, RUBRIC_VERSION, sanitize, type ItemScore } from "./lib/questions.ts";
+import { missing, questionsFor, RUBRIC_VERSIONS, rubricPath, rubricVersionForTask, sanitize, type ItemScore, type RubricVersion } from "./lib/questions.ts";
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const UI = path.join(HERE, "scoring-ui");
@@ -33,12 +33,13 @@ const dir = path.resolve(values.dir);
 const port = Number(values.port);
 
 interface ItemsFile {
-  rubricVersion: number;
+  rubricVersion: RubricVersion;
   items: { id: string; task: Task }[];
 }
 const itemsFile = JSON.parse(readFileSync(path.join(dir, "items.json"), "utf8")) as ItemsFile;
-if (itemsFile.rubricVersion !== RUBRIC_VERSION) {
-  console.error(`items.json was made for rubric version ${itemsFile.rubricVersion}, but the scoring page uses version ${RUBRIC_VERSION}.`);
+const rubricVersion = itemsFile.rubricVersion;
+if (!RUBRIC_VERSIONS.includes(rubricVersion) || itemsFile.items.some((it) => rubricVersionForTask(it.task) !== rubricVersion)) {
+  console.error(`items.json says rubric version ${rubricVersion}, which doesn't match its tasks or isn't supported.`);
   process.exit(1);
 }
 const items = itemsFile.items;
@@ -47,12 +48,16 @@ const byId = new Map(items.map((it, index) => [it.id, { ...it, index }]));
 const scoresPath = path.join(dir, "scores.json");
 const logPath = path.join(dir, "scores.log.jsonl");
 interface ScoresFile {
-  rubricVersion: number;
+  rubricVersion: RubricVersion;
   items: Record<string, ItemScore>;
 }
 const scores: ScoresFile = existsSync(scoresPath)
   ? (JSON.parse(readFileSync(scoresPath, "utf8")) as ScoresFile)
-  : { rubricVersion: RUBRIC_VERSION, items: {} };
+  : { rubricVersion, items: {} };
+if (scores.rubricVersion !== rubricVersion) {
+  console.error(`scores.json is for rubric version ${scores.rubricVersion}, items.json for ${rubricVersion}.`);
+  process.exit(1);
+}
 
 function persist(id: string, score: ItemScore): void {
   scores.items[id] = score;
@@ -114,6 +119,7 @@ const server = createServer(async (req, res) => {
 
     if (req.method === "GET" && url.pathname === "/api/state") {
       return json(res, 200, {
+        rubric: { version: rubricVersion, path: rubricPath(rubricVersion) },
         items: items.map((it) => ({
           id: it.id,
           task: it.task,

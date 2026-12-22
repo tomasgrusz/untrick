@@ -2,10 +2,10 @@ import {
   FRAMINGS,
   MAX_OUTPUT_TOKENS,
   RUNS_PER_CELL,
-  TASKS,
   type Condition,
   type Framing,
   type ModelConfig,
+  TASK_SETS,
   type Task,
 } from "./config.ts";
 import { buildSystemPrompt, buildUserPrompt } from "./prompts.ts";
@@ -22,11 +22,16 @@ export interface PlannedCall {
   user: string;
 }
 
-export function planCalls(models: readonly ModelConfig[], conditions: readonly Condition[], runs = RUNS_PER_CELL): PlannedCall[] {
+export function planCalls(
+  models: readonly ModelConfig[],
+  conditions: readonly Condition[],
+  tasks: readonly Task[] = TASK_SETS.pilot,
+  runs = RUNS_PER_CELL,
+): PlannedCall[] {
   const calls: PlannedCall[] = [];
   for (const model of models)
     for (const condition of conditions)
-      for (const task of TASKS)
+      for (const task of tasks)
         for (const framing of FRAMINGS)
           for (let run = 1; run <= runs; run++)
             calls.push({

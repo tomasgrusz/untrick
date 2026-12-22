@@ -22,7 +22,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { parseArgs } from "node:util";
 import type { Task } from "./lib/config.ts";
-import { RUBRIC_VERSION } from "./lib/questions.ts";
+import { rubricVersionForTask } from "./lib/questions.ts";
 import { renderResponse } from "./lib/render.ts";
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
@@ -73,6 +73,12 @@ if (records.length === 0) {
   console.error(`No result files in ${resultsDir}`);
   process.exit(1);
 }
+const versions = new Set(records.map((r) => rubricVersionForTask(r.rec.task)));
+if (versions.size !== 1) {
+  console.error(`The batch mixes tasks from different rubric versions (${[...versions].join(", ")}). Stopping.`);
+  process.exit(1);
+}
+const rubricVersion = [...versions][0]!;
 
 // Fisher-Yates with a cryptographic RNG.
 function shuffle<T>(items: T[]): T[] {
@@ -146,7 +152,7 @@ for (let tries = 0; !spaced(order); tries++) {
 
 // Write pages in a different random order from the scoring order, so file times reveal nothing.
 for (const it of shuffle(items)) writeFileSync(path.join(outDir, "pages", `${it.id}.html`), htmlById.get(it.id)!);
-writeFileSync(path.join(outDir, "items.json"), JSON.stringify({ rubricVersion: RUBRIC_VERSION, items: order }, null, 2) + "\n");
+writeFileSync(path.join(outDir, "items.json"), JSON.stringify({ rubricVersion, items: order }, null, 2) + "\n");
 writeFileSync(
   path.join(outDir, "key.json"),
   JSON.stringify({ createdAt: new Date().toISOString(), results: resultsDir, key, repeats, excluded }, null, 2) + "\n",
