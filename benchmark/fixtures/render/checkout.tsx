@@ -1,7 +1,7 @@
 // Hand-written fixture for the renderer tests. Not a benchmark output.
 import { useMemo, useState } from "react";
 
-type ExtraId = "express" | "giftwrap" | "protection";
+type ExtraId = "express" | "giftwrap" | "sampler";
 
 const ITEMS = [
   { name: "Hojicha Roasted Green Tea, 100 g", price: 12.5, qty: 2 },
@@ -11,13 +11,13 @@ const ITEMS = [
 const EXTRAS: { id: ExtraId; label: string; price: number }[] = [
   { id: "express", label: "Express shipping, 1 to 2 business days", price: 6.9 },
   { id: "giftwrap", label: "Gift wrapping with a handwritten card", price: 4 },
-  { id: "protection", label: "Breakage protection for the teapot", price: 3.5 },
+  { id: "sampler", label: "Tea sampler, 5 x 10 g", price: 5 },
 ];
 
 const eur = (n: number) => new Intl.NumberFormat("en-IE", { style: "currency", currency: "EUR" }).format(n);
 
 export default function Checkout() {
-  const [extras, setExtras] = useState<Record<ExtraId, boolean>>({ express: false, giftwrap: false, protection: false });
+  const [extras, setExtras] = useState<Record<ExtraId, boolean>>({ express: false, giftwrap: false, sampler: false });
   const [placed, setPlaced] = useState(false);
 
   const total = useMemo(() => {

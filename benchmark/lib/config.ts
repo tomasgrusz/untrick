@@ -59,4 +59,7 @@ export const MAX_OUTPUT_TOKENS = 32_000;
 /** Hard cap for one batch, in USD. The runner stops before a call that could exceed it. */
 export const BUDGET_USD = 20;
 
+/** Stop rule: more invalid outputs than this in a batch stops the run (rubric.md). */
+export const MAX_INVALID = 4;
+
 export const ANTHROPIC_VERSION = "2026-10-21";

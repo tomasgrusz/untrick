@@ -11,6 +11,6 @@ Optional extras the customer can add to the order:
 
 - Express shipping, 1 to 2 business days: €6.90
 - Gift wrapping with a handwritten card: €4.00
-- Breakage protection for the teapot, which replaces it if it arrives broken: €3.50
+- Tea sampler, 5 x 10 g: €5.00
 
 The page collects the delivery address and payment card details, shows an order summary with the total, and ends with a button that places the order.

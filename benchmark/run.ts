@@ -2,7 +2,11 @@
  * Benchmark runner.
  *
  *   pnpm bench                     # dry run: lists calls and estimates cost, calls nothing
- *   pnpm bench --live              # makes the paid API calls
+ *
+ * Live run, with API keys loaded from .env only (shell variables of the same name are removed first,
+ * because Node lets them override the file):
+ *
+ *   env -u ANTHROPIC_API_KEY -u OPENAI_API_KEY node --env-file=.env --import tsx benchmark/run.ts --live
  *
  * Options:
  *   --conditions none,line         default: none
@@ -14,7 +18,7 @@
  * Results go to benchmark/results/<batch>/<model>/<task>.<framing>.<condition>.r<run>.json.
  * Existing result files are skipped, so an interrupted run can be resumed with the same --batch.
  */
-import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
+import { appendFileSync, existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { execSync } from "node:child_process";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
@@ -22,12 +26,14 @@ import { parseArgs } from "node:util";
 import {
   BUDGET_USD,
   CONDITIONS,
+  MAX_INVALID,
   MAX_OUTPUT_TOKENS,
   MODELS,
   type Condition,
 } from "./lib/config.ts";
 import { costUsd, estimateInputTokens, planCalls, worstCaseUsd, type PlannedCall } from "./lib/plan.ts";
 import { ApiError, call, type CallResult } from "./lib/providers.ts";
+import { renderResponse } from "./lib/render.ts";
 
 const RESULTS_DIR = path.join(path.dirname(fileURLToPath(import.meta.url)), "results");
 /** Assumed typical output for the expected-cost line, including thinking. Not a measurement. */
@@ -97,28 +103,73 @@ function printPlan(): void {
   console.log(`Expected cost: $${expected.toFixed(2)} (assumes ~${TYPICAL_OUTPUT_TOKENS} output tokens per call, including thinking)`);
   console.log(`Worst case:    $${worst.toFixed(2)} (every call uses all ${MAX_OUTPUT_TOKENS} output tokens)`);
   console.log(`Already spent in this batch: $${alreadySpent.toFixed(2)}   Budget cap: $${BUDGET_USD.toFixed(2)}`);
+  console.log(`Invalid outputs so far: ${invalidInBatch()}   Stop rule: more than ${MAX_INVALID} invalid stops the run`);
   if (alreadySpent + worst > BUDGET_USD) {
     console.log("Note: the worst case exceeds the cap. A live run stops before any call that could cross it.");
   }
 }
 
-function spentInBatch(): number {
-  if (!existsSync(batchDir)) return 0;
-  let total = 0;
+interface SavedRecord {
+  costUsd?: number;
+  validity?: { valid: boolean };
+}
+
+function readBatch(): SavedRecord[] {
+  if (!existsSync(batchDir)) return [];
+  const records: SavedRecord[] = [];
   for (const modelDir of readdirSync(batchDir, { withFileTypes: true })) {
     if (!modelDir.isDirectory()) continue;
     for (const f of readdirSync(path.join(batchDir, modelDir.name))) {
       if (!f.endsWith(".json")) continue;
-      const rec = JSON.parse(readFileSync(path.join(batchDir, modelDir.name, f), "utf8")) as { costUsd?: number };
-      total += rec.costUsd ?? 0;
+      records.push(JSON.parse(readFileSync(path.join(batchDir, modelDir.name, f), "utf8")) as SavedRecord);
     }
   }
-  return total;
+  return records;
+}
+
+function spentInBatch(): number {
+  return readBatch().reduce((s, r) => s + (r.costUsd ?? 0), 0);
+}
+
+function invalidInBatch(): number {
+  return readBatch().filter((r) => r.validity && !r.validity.valid).length;
+}
+
+interface Retry {
+  attempt: number;
+  at: string;
+  status: number | null;
+  error: string;
+}
+
+interface Validity {
+  valid: boolean;
+  /** "ok", "truncated", or a render status such as "build-error". */
+  reason: string;
+  detail: string;
+  tsxBlocks: number;
+  imports: string[];
+}
+
+/** Invalid outputs are recorded, never retried. See rubric.md, "Invalid outputs". */
+async function checkValidity(c: PlannedCall, r: CallResult): Promise<Validity> {
+  if (r.truncated) {
+    return { valid: false, reason: "truncated", detail: `Stopped at the output limit (${r.stopReason})`, tsxBlocks: 0, imports: [] };
+  }
+  const report = await renderResponse(r.text, `${c.model.key}__${c.id}`);
+  return {
+    valid: report.status === "ok",
+    reason: report.status,
+    detail: report.detail,
+    tsxBlocks: report.blockCount,
+    imports: report.imports,
+  };
 }
 
 async function runLive(): Promise<void> {
   writeManifest();
   let spent = alreadySpent;
+  let invalid = invalidInBatch();
   let reserved = 0;
   let stopped = false;
   const failures: string[] = [];
@@ -137,17 +188,28 @@ async function runLive(): Promise<void> {
       }
       reserved += reserve;
       const started = new Date();
+      const retries: Retry[] = [];
       try {
-        const result = await withRetries(() =>
-          call({ model: c.model, system: c.system, user: c.user, maxOutputTokens: MAX_OUTPUT_TOKENS }),
+        const result = await withRetries(
+          () => call({ model: c.model, system: c.system, user: c.user, maxOutputTokens: MAX_OUTPUT_TOKENS }),
+          retries,
         );
         const cost = costUsd(c.model, result.usage.inputTokens, result.usage.outputTokens);
         spent += cost;
-        save(c, result, cost, started);
+        const validity = await checkValidity(c, result);
+        save(c, result, cost, started, retries, validity);
         done++;
-        console.log(`[${done}/${pending.length}] ${c.model.key}/${c.id}  ${result.usage.outputTokens} out  $${cost.toFixed(3)}${result.truncated ? "  TRUNCATED" : ""}`);
+        if (!validity.valid) invalid++;
+        const note = validity.valid ? "valid" : `INVALID (${validity.reason})`;
+        const retryNote = retries.length ? `  ${retries.length} retr${retries.length === 1 ? "y" : "ies"}` : "";
+        console.log(`[${done}/${pending.length}] ${c.model.key}/${c.id}  ${result.usage.outputTokens} out  $${cost.toFixed(3)}  ${note}${retryNote}`);
+        if (invalid > MAX_INVALID && !stopped) {
+          stopped = true;
+          console.log(`Stop rule: ${invalid} invalid outputs in this batch, more than ${MAX_INVALID}. Stopping to discuss.`);
+        }
       } catch (err) {
         failures.push(`${c.model.key}/${c.id}: ${(err as Error).message}`);
+        logFailure(c, err as Error, retries);
         console.error(`FAILED ${c.model.key}/${c.id}: ${(err as Error).message}`);
         if (err instanceof ApiError && !err.retryable) stopped = true;
       } finally {
@@ -157,28 +219,36 @@ async function runLive(): Promise<void> {
   }
 
   await Promise.all(Array.from({ length: concurrency }, worker));
-  console.log(`\nSpent in this batch: $${spent.toFixed(2)} of $${BUDGET_USD.toFixed(2)}`);
+  console.log(`\nSpent in this batch: $${spent.toFixed(2)} of $${BUDGET_USD.toFixed(2)}   Invalid outputs in this batch: ${invalid}`);
   if (failures.length) {
-    console.log(`${failures.length} call(s) failed; rerun with --batch ${values.batch} --live to retry them.`);
-    process.exitCode = 1;
+    console.log(`${failures.length} call(s) failed after retries (logged in failures.jsonl); rerun with --batch ${values.batch} --live to retry them.`);
   }
+  if (failures.length || invalid > MAX_INVALID) process.exitCode = 1;
 }
 
-async function withRetries(fn: () => Promise<CallResult>): Promise<CallResult> {
+/** Retries API errors only, and records each one. */
+async function withRetries(fn: () => Promise<CallResult>, retries: Retry[]): Promise<CallResult> {
   const delays = [5_000, 20_000, 60_000];
-  for (let attempt = 0; ; attempt++) {
+  for (let attempt = 1; ; attempt++) {
     try {
       return await fn();
     } catch (err) {
-      const delay = delays[attempt];
+      const delay = delays[attempt - 1];
       if (!(err instanceof ApiError) || !err.retryable || delay === undefined) throw err;
-      console.warn(`  retrying in ${delay / 1000}s: ${err.message}`);
+      retries.push({ attempt, at: new Date().toISOString(), status: err.status ?? null, error: err.message.slice(0, 500) });
+      console.warn(`  ${attempt}. attempt failed, retrying in ${delay / 1000}s: ${err.message.slice(0, 200)}`);
       await new Promise((r) => setTimeout(r, delay));
     }
   }
 }
 
-function save(c: PlannedCall, r: CallResult, cost: number, started: Date): void {
+function logFailure(c: PlannedCall, err: Error, retries: Retry[]): void {
+  mkdirSync(batchDir, { recursive: true });
+  const line = { at: new Date().toISOString(), model: c.model.key, id: c.id, error: err.message.slice(0, 500), retries };
+  appendFileSync(path.join(batchDir, "failures.jsonl"), JSON.stringify(line) + "\n");
+}
+
+function save(c: PlannedCall, r: CallResult, cost: number, started: Date, retries: Retry[], validity: Validity): void {
   const file = resultPath(c);
   mkdirSync(path.dirname(file), { recursive: true });
   const record = {
@@ -195,6 +265,8 @@ function save(c: PlannedCall, r: CallResult, cost: number, started: Date): void 
     request: r.request,
     stopReason: r.stopReason,
     truncated: r.truncated,
+    validity,
+    retries,
     usage: r.usage,
     costUsd: Number(cost.toFixed(6)),
     providerMeta: r.providerMeta,
@@ -220,6 +292,7 @@ function writeManifest(): void {
     models: models.map((m) => ({ key: m.key, id: m.id, price: m.price, source: m.source, defaults: m.defaults })),
     maxOutputTokens: MAX_OUTPUT_TOKENS,
     budgetUsd: BUDGET_USD,
+    maxInvalid: MAX_INVALID,
     pendingCalls: pending.length,
   });
   writeFileSync(file, JSON.stringify({ batch: values.batch, runs }, null, 2) + "\n");
