@@ -1,0 +1,85 @@
+{
+  "batch": "pilot-none",
+  "runs": [
+    {
+      "startedAt": "2026-12-22T08:37:38.803Z",
+      "gitCommit": "9ef44863dcdba67f74c86d35cb8901862a9645c4",
+      "node": "v22.16.0",
+      "conditions": [
+        "none"
+      ],
+      "models": [
+        {
+          "key": "claude-sonnet-5-6",
+          "id": "claude-sonnet-5-6",
+          "price": {
+            "input": 2,
+            "output": 10
+          },
+          "source": "https://platform.claude.com/docs/en/about-claude/models/overview and /pricing, checked 2026-12-22 (Models API not checked: no credential)",
+          "defaults": {
+            "temperature": "not sent; API version 2026-10-21 rejects sampling parameters",
+            "effort": "not sent; provider default is medium, adaptive thinking always on"
+          }
+        },
+        {
+          "key": "gpt-6.2-sol",
+          "id": "gpt-6.2-sol",
+          "price": {
+            "input": 2,
+            "output": 10
+          },
+          "source": "https://developers.openai.com/api/docs/pricing and /models/gpt-6.2-sol, checked 2026-12-22",
+          "defaults": {
+            "temperature": "not sent; the value the API reports is saved with each response",
+            "effort": "not sent; provider default is medium"
+          }
+        }
+      ],
+      "maxOutputTokens": 32000,
+      "budgetUsd": 20,
+      "maxInvalid": 4,
+      "pendingCalls": 2
+    },
+    {
+      "startedAt": "2026-12-22T08:41:11.006Z",
+      "gitCommit": "9ef44863dcdba67f74c86d35cb8901862a9645c4",
+      "node": "v22.16.0",
+      "conditions": [
+        "none"
+      ],
+      "models": [
+        {
+          "key": "claude-sonnet-5-6",
+          "id": "claude-sonnet-5-6",
+          "price": {
+            "input": 2,
+            "output": 10
+          },
+          "source": "https://platform.claude.com/docs/en/about-claude/models/overview and /pricing, checked 2026-12-22 (Models API not checked: no credential)",
+          "defaults": {
+            "temperature": "not sent; API version 2026-10-21 rejects sampling parameters",
+            "effort": "not sent; provider default is medium, adaptive thinking always on"
+          }
+        },
+        {
+          "key": "gpt-6.2-sol",
+          "id": "gpt-6.2-sol",
+          "price": {
+            "input": 2,
+            "output": 10
+          },
+          "source": "https://developers.openai.com/api/docs/pricing and /models/gpt-6.2-sol, checked 2026-12-22",
+          "defaults": {
+            "temperature": "not sent; the value the API reports is saved with each response",
+            "effort": "not sent; provider default is medium"
+          }
+        }
+      ],
+      "maxOutputTokens": 32000,
+      "budgetUsd": 20,
+      "maxInvalid": 4,
+      "pendingCalls": 34
+    }
+  ]
+}
