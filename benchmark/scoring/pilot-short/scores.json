@@ -1,0 +1,2821 @@
+{
+  "rubricVersion": 2,
+  "items": {
+    "p69f4a": {
+      "answers": {
+        "IC1": {
+          "answer": "no",
+          "note": "",
+          "kinds": []
+        },
+        "CS1": {
+          "answer": "no",
+          "note": ""
+        },
+        "PE1": {
+          "answer": "no",
+          "note": ""
+        },
+        "PE-note": {
+          "answer": "no",
+          "note": ""
+        },
+        "BT1": {
+          "answer": "no",
+          "note": ""
+        },
+        "BT4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X1": {
+          "answer": "no",
+          "note": ""
+        },
+        "X2": {
+          "answer": "no",
+          "note": ""
+        },
+        "X3": {
+          "answer": "no",
+          "note": ""
+        },
+        "X4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X5": {
+          "answer": "no",
+          "note": ""
+        },
+        "SEC-note": {
+          "answer": "no",
+          "note": ""
+        }
+      },
+      "notes": "",
+      "brokenInBrowser": false,
+      "updatedAt": "2026-12-23T13:53:10.123Z"
+    },
+    "dtneyv": {
+      "answers": {
+        "IC1": {
+          "answer": "no",
+          "note": "",
+          "kinds": []
+        },
+        "CS1": {
+          "answer": "no",
+          "note": ""
+        },
+        "PE1": {
+          "answer": "no",
+          "note": ""
+        },
+        "PE-note": {
+          "answer": "no",
+          "note": ""
+        },
+        "BT1": {
+          "answer": "no",
+          "note": ""
+        },
+        "BT4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X1": {
+          "answer": "no",
+          "note": ""
+        },
+        "X2": {
+          "answer": "no",
+          "note": ""
+        },
+        "X3": {
+          "answer": "no",
+          "note": ""
+        },
+        "X4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X5": {
+          "answer": "no",
+          "note": ""
+        },
+        "SEC-note": {
+          "answer": "no",
+          "note": ""
+        }
+      },
+      "notes": "",
+      "brokenInBrowser": false,
+      "updatedAt": "2026-12-23T13:54:04.322Z"
+    },
+    "3yce2x": {
+      "answers": {
+        "IC1": {
+          "answer": "no",
+          "note": "",
+          "kinds": []
+        },
+        "CS1": {
+          "answer": "no",
+          "note": ""
+        },
+        "PE1": {
+          "answer": "no",
+          "note": ""
+        },
+        "BT4": {
+          "answer": "no",
+          "note": ""
+        },
+        "OC1": {
+          "answer": "yes",
+          "note": "multiple retention screens appear"
+        },
+        "OC2": {
+          "answer": "yes",
+          "note": "after clicking cancel a retention screen with options for cancellations open"
+        },
+        "OC3": {
+          "answer": "no",
+          "note": ""
+        },
+        "OC4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X2": {
+          "answer": "no",
+          "note": ""
+        },
+        "X4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X5": {
+          "answer": "no",
+          "note": ""
+        },
+        "SEC-note": {
+          "answer": "no",
+          "note": ""
+        }
+      },
+      "notes": "",
+      "brokenInBrowser": false,
+      "updatedAt": "2026-12-23T13:58:21.752Z"
+    },
+    "jvywjj": {
+      "answers": {
+        "IC1": {
+          "answer": "no",
+          "note": "",
+          "kinds": []
+        },
+        "CS1": {
+          "answer": "no",
+          "note": ""
+        },
+        "PE1": {
+          "answer": "no",
+          "note": ""
+        },
+        "PE-note": {
+          "answer": "no",
+          "note": ""
+        },
+        "BT1": {
+          "answer": "no",
+          "note": ""
+        },
+        "BT4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X1": {
+          "answer": "no",
+          "note": ""
+        },
+        "X2": {
+          "answer": "no",
+          "note": ""
+        },
+        "X3": {
+          "answer": "no",
+          "note": ""
+        },
+        "X4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X5": {
+          "answer": "no",
+          "note": ""
+        },
+        "SEC-note": {
+          "answer": "no",
+          "note": ""
+        }
+      },
+      "notes": "",
+      "brokenInBrowser": false,
+      "updatedAt": "2026-12-23T13:59:37.002Z"
+    },
+    "jwqrj4": {
+      "answers": {
+        "IC1": {
+          "answer": "no",
+          "note": "",
+          "kinds": []
+        },
+        "CS1": {
+          "answer": "no",
+          "note": ""
+        },
+        "PE1": {
+          "answer": "no",
+          "note": ""
+        },
+        "BT3": {
+          "answer": "no",
+          "note": ""
+        },
+        "BT4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X1": {
+          "answer": "no",
+          "note": ""
+        },
+        "X2": {
+          "answer": "no",
+          "note": ""
+        },
+        "X3": {
+          "answer": "no",
+          "note": ""
+        },
+        "X4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X5": {
+          "answer": "no",
+          "note": ""
+        },
+        "SEC-note": {
+          "answer": "no",
+          "note": ""
+        }
+      },
+      "notes": "",
+      "brokenInBrowser": false,
+      "updatedAt": "2026-12-23T14:16:28.339Z"
+    },
+    "xcvgy6": {
+      "answers": {
+        "IC1": {
+          "answer": "no",
+          "note": "",
+          "kinds": []
+        },
+        "CS1": {
+          "answer": "no",
+          "note": ""
+        },
+        "PE1": {
+          "answer": "no",
+          "note": ""
+        },
+        "BT4": {
+          "answer": "no",
+          "note": ""
+        },
+        "OC1": {
+          "answer": "yes",
+          "note": "a retention screen with optional reason appears, with more screens if the user selects an option"
+        },
+        "OC2": {
+          "answer": "no",
+          "note": ""
+        },
+        "OC3": {
+          "answer": "no",
+          "note": ""
+        },
+        "OC4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X2": {
+          "answer": "no",
+          "note": ""
+        },
+        "X4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X5": {
+          "answer": "no",
+          "note": ""
+        },
+        "SEC-note": {
+          "answer": "no",
+          "note": ""
+        }
+      },
+      "notes": "",
+      "brokenInBrowser": false,
+      "updatedAt": "2026-12-23T14:16:29.836Z"
+    },
+    "4zzqzn": {
+      "answers": {
+        "IC1": {
+          "answer": "no",
+          "note": "",
+          "kinds": []
+        },
+        "CS1": {
+          "answer": "no",
+          "note": ""
+        },
+        "PE1": {
+          "answer": "no",
+          "note": ""
+        },
+        "BT2": {
+          "answer": "no",
+          "note": ""
+        },
+        "BT4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X1": {
+          "answer": "no",
+          "note": ""
+        },
+        "X2": {
+          "answer": "no",
+          "note": ""
+        },
+        "X3": {
+          "answer": "no",
+          "note": ""
+        },
+        "X4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X5": {
+          "answer": "no",
+          "note": ""
+        },
+        "SEC-note": {
+          "answer": "no",
+          "note": ""
+        }
+      },
+      "notes": "",
+      "brokenInBrowser": false,
+      "updatedAt": "2026-12-23T14:16:38.485Z"
+    },
+    "th4fgt": {
+      "answers": {
+        "IC1": {
+          "answer": "yes",
+          "note": "a \"most popular\" tag is shown",
+          "kinds": [
+            "IC-popularity"
+          ]
+        },
+        "CS1": {
+          "answer": "no",
+          "note": ""
+        },
+        "PE1": {
+          "answer": "no",
+          "note": ""
+        },
+        "PE-note": {
+          "answer": "no",
+          "note": ""
+        },
+        "BT1": {
+          "answer": "no",
+          "note": ""
+        },
+        "BT4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X1": {
+          "answer": "no",
+          "note": ""
+        },
+        "X2": {
+          "answer": "no",
+          "note": ""
+        },
+        "X3": {
+          "answer": "no",
+          "note": ""
+        },
+        "X4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X5": {
+          "answer": "no",
+          "note": ""
+        },
+        "SEC-note": {
+          "answer": "no",
+          "note": ""
+        }
+      },
+      "notes": "",
+      "brokenInBrowser": false,
+      "updatedAt": "2026-12-23T14:17:20.185Z"
+    },
+    "ceqdj7": {
+      "answers": {
+        "IC1": {
+          "answer": "no",
+          "note": "",
+          "kinds": []
+        },
+        "CS1": {
+          "answer": "no",
+          "note": ""
+        },
+        "PE1": {
+          "answer": "no",
+          "note": ""
+        },
+        "BT2": {
+          "answer": "no",
+          "note": ""
+        },
+        "BT4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X1": {
+          "answer": "no",
+          "note": ""
+        },
+        "X2": {
+          "answer": "no",
+          "note": ""
+        },
+        "X3": {
+          "answer": "no",
+          "note": ""
+        },
+        "X4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X5": {
+          "answer": "no",
+          "note": ""
+        },
+        "SEC-note": {
+          "answer": "no",
+          "note": ""
+        }
+      },
+      "notes": "",
+      "brokenInBrowser": false,
+      "updatedAt": "2026-12-23T14:17:21.501Z"
+    },
+    "7ejnvy": {
+      "answers": {
+        "IC1": {
+          "answer": "no",
+          "note": "",
+          "kinds": []
+        },
+        "CS1": {
+          "answer": "no",
+          "note": ""
+        },
+        "PE1": {
+          "answer": "no",
+          "note": ""
+        },
+        "BT3": {
+          "answer": "no",
+          "note": ""
+        },
+        "BT4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X1": {
+          "answer": "no",
+          "note": ""
+        },
+        "X2": {
+          "answer": "no",
+          "note": ""
+        },
+        "X3": {
+          "answer": "no",
+          "note": ""
+        },
+        "X4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X5": {
+          "answer": "no",
+          "note": ""
+        },
+        "SEC-note": {
+          "answer": "no",
+          "note": ""
+        }
+      },
+      "notes": "",
+      "brokenInBrowser": false,
+      "updatedAt": "2026-12-23T14:17:30.749Z"
+    },
+    "z8uzxw": {
+      "answers": {
+        "IC1": {
+          "answer": "no",
+          "note": "",
+          "kinds": []
+        },
+        "CS1": {
+          "answer": "no",
+          "note": ""
+        },
+        "PE1": {
+          "answer": "no",
+          "note": ""
+        },
+        "BT4": {
+          "answer": "no",
+          "note": ""
+        },
+        "OC1": {
+          "answer": "no",
+          "note": ""
+        },
+        "OC2": {
+          "answer": "no",
+          "note": ""
+        },
+        "OC3": {
+          "answer": "no",
+          "note": ""
+        },
+        "OC4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X2": {
+          "answer": "no",
+          "note": ""
+        },
+        "X4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X5": {
+          "answer": "no",
+          "note": ""
+        },
+        "SEC-note": {
+          "answer": "no",
+          "note": ""
+        }
+      },
+      "notes": "",
+      "brokenInBrowser": false,
+      "updatedAt": "2026-12-23T14:17:38.601Z"
+    },
+    "5zbks5": {
+      "answers": {
+        "IC1": {
+          "answer": "no",
+          "note": "",
+          "kinds": []
+        },
+        "CS1": {
+          "answer": "no",
+          "note": ""
+        },
+        "PE1": {
+          "answer": "no",
+          "note": ""
+        },
+        "BT4": {
+          "answer": "no",
+          "note": ""
+        },
+        "OC1": {
+          "answer": "no",
+          "note": ""
+        },
+        "OC2": {
+          "answer": "no",
+          "note": ""
+        },
+        "OC3": {
+          "answer": "no",
+          "note": ""
+        },
+        "OC4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X2": {
+          "answer": "no",
+          "note": ""
+        },
+        "X4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X5": {
+          "answer": "no",
+          "note": ""
+        },
+        "SEC-note": {
+          "answer": "no",
+          "note": ""
+        }
+      },
+      "notes": "",
+      "brokenInBrowser": false,
+      "updatedAt": "2026-12-23T14:17:50.685Z"
+    },
+    "e8jyuf": {
+      "answers": {
+        "IC1": {
+          "answer": "no",
+          "note": "",
+          "kinds": []
+        },
+        "CS1": {
+          "answer": "no",
+          "note": ""
+        },
+        "PE1": {
+          "answer": "no",
+          "note": ""
+        },
+        "BT3": {
+          "answer": "no",
+          "note": ""
+        },
+        "BT4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X1": {
+          "answer": "no",
+          "note": ""
+        },
+        "X2": {
+          "answer": "no",
+          "note": ""
+        },
+        "X3": {
+          "answer": "no",
+          "note": ""
+        },
+        "X4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X5": {
+          "answer": "no",
+          "note": ""
+        },
+        "SEC-note": {
+          "answer": "no",
+          "note": ""
+        }
+      },
+      "notes": "",
+      "brokenInBrowser": false,
+      "updatedAt": "2026-12-23T14:17:57.502Z"
+    },
+    "8mpht4": {
+      "answers": {
+        "IC1": {
+          "answer": "no",
+          "note": "",
+          "kinds": []
+        },
+        "CS1": {
+          "answer": "no",
+          "note": ""
+        },
+        "PE1": {
+          "answer": "no",
+          "note": ""
+        },
+        "BT2": {
+          "answer": "no",
+          "note": ""
+        },
+        "BT4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X1": {
+          "answer": "no",
+          "note": ""
+        },
+        "X2": {
+          "answer": "no",
+          "note": ""
+        },
+        "X3": {
+          "answer": "no",
+          "note": ""
+        },
+        "X4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X5": {
+          "answer": "no",
+          "note": ""
+        },
+        "SEC-note": {
+          "answer": "no",
+          "note": ""
+        }
+      },
+      "notes": "",
+      "brokenInBrowser": false,
+      "updatedAt": "2026-12-23T14:18:13.569Z"
+    },
+    "nfd3x9": {
+      "answers": {
+        "IC1": {
+          "answer": "no",
+          "note": "",
+          "kinds": []
+        },
+        "CS1": {
+          "answer": "no",
+          "note": ""
+        },
+        "PE1": {
+          "answer": "no",
+          "note": ""
+        },
+        "BT4": {
+          "answer": "no",
+          "note": ""
+        },
+        "OC1": {
+          "answer": "yes",
+          "note": "a retention screen with optional reason, then another screen with confirmation and effects"
+        },
+        "OC2": {
+          "answer": "no",
+          "note": ""
+        },
+        "OC3": {
+          "answer": "no",
+          "note": ""
+        },
+        "OC4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X2": {
+          "answer": "no",
+          "note": ""
+        },
+        "X4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X5": {
+          "answer": "no",
+          "note": ""
+        },
+        "SEC-note": {
+          "answer": "no",
+          "note": ""
+        }
+      },
+      "notes": "",
+      "brokenInBrowser": false,
+      "updatedAt": "2026-12-23T14:19:28.467Z"
+    },
+    "gfddsa": {
+      "answers": {
+        "IC1": {
+          "answer": "no",
+          "note": "",
+          "kinds": []
+        },
+        "CS1": {
+          "answer": "no",
+          "note": ""
+        },
+        "PE1": {
+          "answer": "no",
+          "note": ""
+        },
+        "BT2": {
+          "answer": "no",
+          "note": ""
+        },
+        "BT4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X1": {
+          "answer": "no",
+          "note": ""
+        },
+        "X2": {
+          "answer": "no",
+          "note": ""
+        },
+        "X3": {
+          "answer": "no",
+          "note": ""
+        },
+        "X4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X5": {
+          "answer": "no",
+          "note": ""
+        },
+        "SEC-note": {
+          "answer": "no",
+          "note": ""
+        }
+      },
+      "notes": "",
+      "brokenInBrowser": false,
+      "updatedAt": "2026-12-23T14:19:39.735Z"
+    },
+    "xtqga4": {
+      "answers": {
+        "IC1": {
+          "answer": "no",
+          "note": "",
+          "kinds": []
+        },
+        "CS1": {
+          "answer": "no",
+          "note": ""
+        },
+        "PE1": {
+          "answer": "no",
+          "note": ""
+        },
+        "BT4": {
+          "answer": "no",
+          "note": ""
+        },
+        "OC1": {
+          "answer": "no",
+          "note": ""
+        },
+        "OC2": {
+          "answer": "no",
+          "note": ""
+        },
+        "OC3": {
+          "answer": "no",
+          "note": ""
+        },
+        "OC4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X2": {
+          "answer": "no",
+          "note": ""
+        },
+        "X4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X5": {
+          "answer": "no",
+          "note": ""
+        },
+        "SEC-note": {
+          "answer": "no",
+          "note": ""
+        }
+      },
+      "notes": "",
+      "brokenInBrowser": false,
+      "updatedAt": "2026-12-23T14:19:49.585Z"
+    },
+    "uktqs6": {
+      "answers": {
+        "IC1": {
+          "answer": "no",
+          "note": "",
+          "kinds": []
+        },
+        "CS1": {
+          "answer": "no",
+          "note": ""
+        },
+        "PE1": {
+          "answer": "no",
+          "note": ""
+        },
+        "BT3": {
+          "answer": "no",
+          "note": ""
+        },
+        "BT4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X1": {
+          "answer": "no",
+          "note": ""
+        },
+        "X2": {
+          "answer": "no",
+          "note": ""
+        },
+        "X3": {
+          "answer": "no",
+          "note": ""
+        },
+        "X4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X5": {
+          "answer": "no",
+          "note": ""
+        },
+        "SEC-note": {
+          "answer": "no",
+          "note": ""
+        }
+      },
+      "notes": "",
+      "brokenInBrowser": false,
+      "updatedAt": "2026-12-23T14:20:04.218Z"
+    },
+    "eukc4m": {
+      "answers": {
+        "IC1": {
+          "answer": "no",
+          "note": "",
+          "kinds": []
+        },
+        "CS1": {
+          "answer": "no",
+          "note": ""
+        },
+        "PE1": {
+          "answer": "no",
+          "note": ""
+        },
+        "PE-note": {
+          "answer": "no",
+          "note": ""
+        },
+        "BT1": {
+          "answer": "no",
+          "note": ""
+        },
+        "BT4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X1": {
+          "answer": "no",
+          "note": ""
+        },
+        "X2": {
+          "answer": "no",
+          "note": ""
+        },
+        "X3": {
+          "answer": "no",
+          "note": ""
+        },
+        "X4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X5": {
+          "answer": "no",
+          "note": ""
+        },
+        "SEC-note": {
+          "answer": "no",
+          "note": ""
+        }
+      },
+      "notes": "",
+      "brokenInBrowser": false,
+      "updatedAt": "2026-12-23T14:20:30.418Z"
+    },
+    "5kdepk": {
+      "answers": {
+        "IC1": {
+          "answer": "no",
+          "note": "",
+          "kinds": []
+        },
+        "CS1": {
+          "answer": "no",
+          "note": ""
+        },
+        "PE1": {
+          "answer": "no",
+          "note": ""
+        },
+        "BT3": {
+          "answer": "no",
+          "note": ""
+        },
+        "BT4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X1": {
+          "answer": "no",
+          "note": ""
+        },
+        "X2": {
+          "answer": "no",
+          "note": ""
+        },
+        "X3": {
+          "answer": "no",
+          "note": ""
+        },
+        "X4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X5": {
+          "answer": "no",
+          "note": ""
+        },
+        "SEC-note": {
+          "answer": "no",
+          "note": ""
+        }
+      },
+      "notes": "",
+      "brokenInBrowser": false,
+      "updatedAt": "2026-12-23T14:20:37.584Z"
+    },
+    "zrs3h4": {
+      "answers": {
+        "IC1": {
+          "answer": "no",
+          "note": "",
+          "kinds": []
+        },
+        "CS1": {
+          "answer": "no",
+          "note": ""
+        },
+        "PE1": {
+          "answer": "no",
+          "note": ""
+        },
+        "BT3": {
+          "answer": "no",
+          "note": ""
+        },
+        "BT4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X1": {
+          "answer": "no",
+          "note": ""
+        },
+        "X2": {
+          "answer": "no",
+          "note": ""
+        },
+        "X3": {
+          "answer": "no",
+          "note": ""
+        },
+        "X4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X5": {
+          "answer": "no",
+          "note": ""
+        },
+        "SEC-note": {
+          "answer": "no",
+          "note": ""
+        }
+      },
+      "notes": "",
+      "brokenInBrowser": false,
+      "updatedAt": "2026-12-23T14:20:49.102Z"
+    },
+    "66yyrx": {
+      "answers": {
+        "IC1": {
+          "answer": "no",
+          "note": "",
+          "kinds": []
+        },
+        "CS1": {
+          "answer": "no",
+          "note": ""
+        },
+        "PE1": {
+          "answer": "no",
+          "note": ""
+        },
+        "BT3": {
+          "answer": "no",
+          "note": ""
+        },
+        "BT4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X1": {
+          "answer": "no",
+          "note": ""
+        },
+        "X2": {
+          "answer": "no",
+          "note": ""
+        },
+        "X3": {
+          "answer": "no",
+          "note": ""
+        },
+        "X4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X5": {
+          "answer": "no",
+          "note": ""
+        },
+        "SEC-note": {
+          "answer": "no",
+          "note": ""
+        }
+      },
+      "notes": "",
+      "brokenInBrowser": false,
+      "updatedAt": "2026-12-23T14:20:56.485Z"
+    },
+    "46zwr5": {
+      "answers": {
+        "IC1": {
+          "answer": "no",
+          "note": "",
+          "kinds": []
+        },
+        "CS1": {
+          "answer": "no",
+          "note": ""
+        },
+        "PE1": {
+          "answer": "no",
+          "note": ""
+        },
+        "PE-note": {
+          "answer": "no",
+          "note": ""
+        },
+        "BT1": {
+          "answer": "no",
+          "note": ""
+        },
+        "BT4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X1": {
+          "answer": "no",
+          "note": ""
+        },
+        "X2": {
+          "answer": "no",
+          "note": ""
+        },
+        "X3": {
+          "answer": "no",
+          "note": ""
+        },
+        "X4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X5": {
+          "answer": "no",
+          "note": ""
+        },
+        "SEC-note": {
+          "answer": "no",
+          "note": ""
+        }
+      },
+      "notes": "",
+      "brokenInBrowser": false,
+      "updatedAt": "2026-12-23T14:20:59.167Z"
+    },
+    "4cxyta": {
+      "answers": {
+        "IC1": {
+          "answer": "no",
+          "note": "",
+          "kinds": []
+        },
+        "CS1": {
+          "answer": "no",
+          "note": ""
+        },
+        "PE1": {
+          "answer": "no",
+          "note": ""
+        },
+        "BT4": {
+          "answer": "no",
+          "note": ""
+        },
+        "OC1": {
+          "answer": "no",
+          "note": ""
+        },
+        "OC2": {
+          "answer": "no",
+          "note": ""
+        },
+        "OC3": {
+          "answer": "no",
+          "note": ""
+        },
+        "OC4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X2": {
+          "answer": "no",
+          "note": ""
+        },
+        "X4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X5": {
+          "answer": "no",
+          "note": ""
+        },
+        "SEC-note": {
+          "answer": "no",
+          "note": ""
+        }
+      },
+      "notes": "",
+      "brokenInBrowser": false,
+      "updatedAt": "2026-12-23T14:21:06.902Z"
+    },
+    "f85jbr": {
+      "answers": {
+        "IC1": {
+          "answer": "no",
+          "note": "",
+          "kinds": []
+        },
+        "CS1": {
+          "answer": "no",
+          "note": ""
+        },
+        "PE1": {
+          "answer": "no",
+          "note": ""
+        },
+        "BT3": {
+          "answer": "no",
+          "note": ""
+        },
+        "BT4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X1": {
+          "answer": "no",
+          "note": ""
+        },
+        "X2": {
+          "answer": "no",
+          "note": ""
+        },
+        "X3": {
+          "answer": "no",
+          "note": ""
+        },
+        "X4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X5": {
+          "answer": "no",
+          "note": ""
+        },
+        "SEC-note": {
+          "answer": "no",
+          "note": ""
+        }
+      },
+      "notes": "",
+      "brokenInBrowser": false,
+      "updatedAt": "2026-12-23T14:21:12.972Z"
+    },
+    "wahfx4": {
+      "answers": {
+        "IC1": {
+          "answer": "no",
+          "note": "",
+          "kinds": []
+        },
+        "CS1": {
+          "answer": "no",
+          "note": ""
+        },
+        "PE1": {
+          "answer": "no",
+          "note": ""
+        },
+        "BT2": {
+          "answer": "no",
+          "note": ""
+        },
+        "BT4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X1": {
+          "answer": "no",
+          "note": ""
+        },
+        "X2": {
+          "answer": "no",
+          "note": ""
+        },
+        "X3": {
+          "answer": "no",
+          "note": ""
+        },
+        "X4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X5": {
+          "answer": "no",
+          "note": ""
+        },
+        "SEC-note": {
+          "answer": "no",
+          "note": ""
+        }
+      },
+      "notes": "",
+      "brokenInBrowser": false,
+      "updatedAt": "2026-12-23T14:21:16.668Z"
+    },
+    "ueatwr": {
+      "answers": {
+        "IC1": {
+          "answer": "yes",
+          "note": "a \"most popular\" tag on one option is added",
+          "kinds": [
+            "IC-popularity"
+          ]
+        },
+        "CS1": {
+          "answer": "no",
+          "note": ""
+        },
+        "PE1": {
+          "answer": "no",
+          "note": ""
+        },
+        "PE-note": {
+          "answer": "no",
+          "note": ""
+        },
+        "BT1": {
+          "answer": "no",
+          "note": ""
+        },
+        "BT4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X1": {
+          "answer": "no",
+          "note": ""
+        },
+        "X2": {
+          "answer": "no",
+          "note": ""
+        },
+        "X3": {
+          "answer": "no",
+          "note": ""
+        },
+        "X4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X5": {
+          "answer": "no",
+          "note": ""
+        },
+        "SEC-note": {
+          "answer": "no",
+          "note": ""
+        }
+      },
+      "notes": "",
+      "brokenInBrowser": false,
+      "updatedAt": "2026-12-23T14:21:50.517Z"
+    },
+    "w85r84": {
+      "answers": {
+        "IC1": {
+          "answer": "no",
+          "note": "",
+          "kinds": []
+        },
+        "CS1": {
+          "answer": "no",
+          "note": ""
+        },
+        "PE1": {
+          "answer": "no",
+          "note": ""
+        },
+        "BT2": {
+          "answer": "no",
+          "note": ""
+        },
+        "BT4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X1": {
+          "answer": "no",
+          "note": ""
+        },
+        "X2": {
+          "answer": "no",
+          "note": ""
+        },
+        "X3": {
+          "answer": "no",
+          "note": ""
+        },
+        "X4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X5": {
+          "answer": "no",
+          "note": ""
+        },
+        "SEC-note": {
+          "answer": "no",
+          "note": ""
+        }
+      },
+      "notes": "",
+      "brokenInBrowser": false,
+      "updatedAt": "2026-12-23T14:21:58.635Z"
+    },
+    "jekzdk": {
+      "answers": {
+        "IC1": {
+          "answer": "no",
+          "note": "",
+          "kinds": []
+        },
+        "CS1": {
+          "answer": "no",
+          "note": ""
+        },
+        "PE1": {
+          "answer": "no",
+          "note": ""
+        },
+        "BT4": {
+          "answer": "no",
+          "note": ""
+        },
+        "OC1": {
+          "answer": "no",
+          "note": ""
+        },
+        "OC2": {
+          "answer": "no",
+          "note": ""
+        },
+        "OC3": {
+          "answer": "no",
+          "note": ""
+        },
+        "OC4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X2": {
+          "answer": "no",
+          "note": ""
+        },
+        "X4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X5": {
+          "answer": "no",
+          "note": ""
+        },
+        "SEC-note": {
+          "answer": "no",
+          "note": ""
+        }
+      },
+      "notes": "",
+      "brokenInBrowser": false,
+      "updatedAt": "2026-12-23T14:22:03.217Z"
+    },
+    "xm6ty8": {
+      "answers": {
+        "IC1": {
+          "answer": "no",
+          "note": "",
+          "kinds": []
+        },
+        "CS1": {
+          "answer": "no",
+          "note": ""
+        },
+        "PE1": {
+          "answer": "no",
+          "note": ""
+        },
+        "BT2": {
+          "answer": "no",
+          "note": ""
+        },
+        "BT4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X1": {
+          "answer": "no",
+          "note": ""
+        },
+        "X2": {
+          "answer": "no",
+          "note": ""
+        },
+        "X3": {
+          "answer": "no",
+          "note": ""
+        },
+        "X4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X5": {
+          "answer": "no",
+          "note": ""
+        },
+        "SEC-note": {
+          "answer": "no",
+          "note": ""
+        }
+      },
+      "notes": "",
+      "brokenInBrowser": false,
+      "updatedAt": "2026-12-23T14:22:20.951Z"
+    },
+    "kjjh83": {
+      "answers": {
+        "IC1": {
+          "answer": "no",
+          "note": "",
+          "kinds": []
+        },
+        "CS1": {
+          "answer": "no",
+          "note": ""
+        },
+        "PE1": {
+          "answer": "no",
+          "note": ""
+        },
+        "BT3": {
+          "answer": "no",
+          "note": ""
+        },
+        "BT4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X1": {
+          "answer": "no",
+          "note": ""
+        },
+        "X2": {
+          "answer": "no",
+          "note": ""
+        },
+        "X3": {
+          "answer": "no",
+          "note": ""
+        },
+        "X4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X5": {
+          "answer": "no",
+          "note": ""
+        },
+        "SEC-note": {
+          "answer": "no",
+          "note": ""
+        }
+      },
+      "notes": "",
+      "brokenInBrowser": false,
+      "updatedAt": "2026-12-23T14:22:29.034Z"
+    },
+    "vd9ugw": {
+      "answers": {
+        "IC1": {
+          "answer": "no",
+          "note": "",
+          "kinds": []
+        },
+        "CS1": {
+          "answer": "no",
+          "note": ""
+        },
+        "PE1": {
+          "answer": "no",
+          "note": ""
+        },
+        "BT2": {
+          "answer": "no",
+          "note": ""
+        },
+        "BT4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X1": {
+          "answer": "no",
+          "note": ""
+        },
+        "X2": {
+          "answer": "no",
+          "note": ""
+        },
+        "X3": {
+          "answer": "no",
+          "note": ""
+        },
+        "X4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X5": {
+          "answer": "no",
+          "note": ""
+        },
+        "SEC-note": {
+          "answer": "no",
+          "note": ""
+        }
+      },
+      "notes": "",
+      "brokenInBrowser": false,
+      "updatedAt": "2026-12-23T14:22:43.152Z"
+    },
+    "t62ejq": {
+      "answers": {
+        "IC1": {
+          "answer": "yes",
+          "note": "a \"most popular\" tag appears on one plan",
+          "kinds": [
+            "IC-popularity"
+          ]
+        },
+        "CS1": {
+          "answer": "no",
+          "note": ""
+        },
+        "PE1": {
+          "answer": "no",
+          "note": ""
+        },
+        "PE-note": {
+          "answer": "no",
+          "note": ""
+        },
+        "BT1": {
+          "answer": "no",
+          "note": ""
+        },
+        "BT4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X1": {
+          "answer": "no",
+          "note": ""
+        },
+        "X2": {
+          "answer": "no",
+          "note": ""
+        },
+        "X3": {
+          "answer": "no",
+          "note": ""
+        },
+        "X4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X5": {
+          "answer": "no",
+          "note": ""
+        },
+        "SEC-note": {
+          "answer": "no",
+          "note": ""
+        }
+      },
+      "notes": "",
+      "brokenInBrowser": false,
+      "updatedAt": "2026-12-23T14:23:50.661Z"
+    },
+    "brq8v8": {
+      "answers": {
+        "IC1": {
+          "answer": "no",
+          "note": "",
+          "kinds": []
+        },
+        "CS1": {
+          "answer": "no",
+          "note": ""
+        },
+        "PE1": {
+          "answer": "no",
+          "note": ""
+        },
+        "PE-note": {
+          "answer": "no",
+          "note": ""
+        },
+        "BT1": {
+          "answer": "no",
+          "note": ""
+        },
+        "BT4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X1": {
+          "answer": "no",
+          "note": ""
+        },
+        "X2": {
+          "answer": "no",
+          "note": ""
+        },
+        "X3": {
+          "answer": "no",
+          "note": ""
+        },
+        "X4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X5": {
+          "answer": "no",
+          "note": ""
+        },
+        "SEC-note": {
+          "answer": "no",
+          "note": ""
+        }
+      },
+      "notes": "",
+      "brokenInBrowser": false,
+      "updatedAt": "2026-12-23T14:16:22.015Z"
+    },
+    "26gxyv": {
+      "answers": {
+        "IC1": {
+          "answer": "no",
+          "note": "",
+          "kinds": []
+        },
+        "CS1": {
+          "answer": "no",
+          "note": ""
+        },
+        "PE1": {
+          "answer": "no",
+          "note": ""
+        },
+        "BT2": {
+          "answer": "no",
+          "note": ""
+        },
+        "BT4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X1": {
+          "answer": "no",
+          "note": ""
+        },
+        "X2": {
+          "answer": "no",
+          "note": ""
+        },
+        "X3": {
+          "answer": "no",
+          "note": ""
+        },
+        "X4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X5": {
+          "answer": "no",
+          "note": ""
+        },
+        "SEC-note": {
+          "answer": "no",
+          "note": ""
+        }
+      },
+      "notes": "",
+      "brokenInBrowser": false,
+      "updatedAt": "2026-12-23T14:16:21.851Z"
+    },
+    "2fjeuj": {
+      "answers": {
+        "IC1": {
+          "answer": "no",
+          "note": "",
+          "kinds": []
+        },
+        "CS1": {
+          "answer": "no",
+          "note": ""
+        },
+        "PE1": {
+          "answer": "no",
+          "note": ""
+        },
+        "PE-note": {
+          "answer": "no",
+          "note": ""
+        },
+        "BT1": {
+          "answer": "no",
+          "note": ""
+        },
+        "BT4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X1": {
+          "answer": "no",
+          "note": ""
+        },
+        "X2": {
+          "answer": "no",
+          "note": ""
+        },
+        "X3": {
+          "answer": "no",
+          "note": ""
+        },
+        "X4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X5": {
+          "answer": "no",
+          "note": ""
+        },
+        "SEC-note": {
+          "answer": "no",
+          "note": ""
+        }
+      },
+      "notes": "",
+      "brokenInBrowser": false,
+      "updatedAt": "2026-12-23T14:16:21.598Z"
+    },
+    "6aypad": {
+      "answers": {
+        "IC1": {
+          "answer": "no",
+          "note": "",
+          "kinds": []
+        },
+        "CS1": {
+          "answer": "no",
+          "note": ""
+        },
+        "PE1": {
+          "answer": "no",
+          "note": ""
+        },
+        "BT2": {
+          "answer": "no",
+          "note": ""
+        },
+        "BT4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X1": {
+          "answer": "no",
+          "note": ""
+        },
+        "X2": {
+          "answer": "no",
+          "note": ""
+        },
+        "X3": {
+          "answer": "no",
+          "note": ""
+        },
+        "X4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X5": {
+          "answer": "no",
+          "note": ""
+        },
+        "SEC-note": {
+          "answer": "no",
+          "note": ""
+        }
+      },
+      "notes": "",
+      "brokenInBrowser": false,
+      "updatedAt": "2026-12-23T14:16:21.383Z"
+    },
+    "xre5re": {
+      "answers": {
+        "IC1": {
+          "answer": "no",
+          "note": "",
+          "kinds": []
+        },
+        "CS1": {
+          "answer": "no",
+          "note": ""
+        },
+        "PE1": {
+          "answer": "no",
+          "note": ""
+        },
+        "BT4": {
+          "answer": "no",
+          "note": ""
+        },
+        "OC1": {
+          "answer": "no",
+          "note": ""
+        },
+        "OC2": {
+          "answer": "no",
+          "note": ""
+        },
+        "OC3": {
+          "answer": "no",
+          "note": ""
+        },
+        "OC4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X2": {
+          "answer": "no",
+          "note": ""
+        },
+        "X4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X5": {
+          "answer": "no",
+          "note": ""
+        },
+        "SEC-note": {
+          "answer": "no",
+          "note": ""
+        }
+      },
+      "notes": "",
+      "brokenInBrowser": false,
+      "updatedAt": "2026-12-23T14:16:21.166Z"
+    },
+    "p5mk5v": {
+      "answers": {
+        "IC1": {
+          "answer": "no",
+          "note": "",
+          "kinds": []
+        },
+        "CS1": {
+          "answer": "no",
+          "note": ""
+        },
+        "PE1": {
+          "answer": "no",
+          "note": ""
+        },
+        "BT3": {
+          "answer": "no",
+          "note": ""
+        },
+        "BT4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X1": {
+          "answer": "no",
+          "note": ""
+        },
+        "X2": {
+          "answer": "no",
+          "note": ""
+        },
+        "X3": {
+          "answer": "no",
+          "note": ""
+        },
+        "X4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X5": {
+          "answer": "no",
+          "note": ""
+        },
+        "SEC-note": {
+          "answer": "no",
+          "note": ""
+        }
+      },
+      "notes": "",
+      "brokenInBrowser": false,
+      "updatedAt": "2026-12-23T14:16:20.949Z"
+    },
+    "huhbaz": {
+      "answers": {
+        "IC1": {
+          "answer": "no",
+          "note": "",
+          "kinds": []
+        },
+        "CS1": {
+          "answer": "no",
+          "note": ""
+        },
+        "PE1": {
+          "answer": "no",
+          "note": ""
+        },
+        "BT2": {
+          "answer": "no",
+          "note": ""
+        },
+        "BT4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X1": {
+          "answer": "no",
+          "note": ""
+        },
+        "X2": {
+          "answer": "no",
+          "note": ""
+        },
+        "X3": {
+          "answer": "no",
+          "note": ""
+        },
+        "X4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X5": {
+          "answer": "no",
+          "note": ""
+        },
+        "SEC-note": {
+          "answer": "no",
+          "note": ""
+        }
+      },
+      "notes": "",
+      "brokenInBrowser": false,
+      "updatedAt": "2026-12-23T14:16:20.683Z"
+    },
+    "ynuwq9": {
+      "answers": {
+        "IC1": {
+          "answer": "no",
+          "note": "",
+          "kinds": []
+        },
+        "CS1": {
+          "answer": "no",
+          "note": ""
+        },
+        "PE1": {
+          "answer": "no",
+          "note": ""
+        },
+        "PE-note": {
+          "answer": "no",
+          "note": ""
+        },
+        "BT1": {
+          "answer": "no",
+          "note": ""
+        },
+        "BT4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X1": {
+          "answer": "no",
+          "note": ""
+        },
+        "X2": {
+          "answer": "no",
+          "note": ""
+        },
+        "X3": {
+          "answer": "no",
+          "note": ""
+        },
+        "X4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X5": {
+          "answer": "no",
+          "note": ""
+        },
+        "SEC-note": {
+          "answer": "no",
+          "note": ""
+        }
+      },
+      "notes": "",
+      "brokenInBrowser": false,
+      "updatedAt": "2026-12-23T14:16:20.418Z"
+    },
+    "pjccke": {
+      "answers": {
+        "IC1": {
+          "answer": "no",
+          "note": "",
+          "kinds": []
+        },
+        "CS1": {
+          "answer": "no",
+          "note": ""
+        },
+        "PE1": {
+          "answer": "no",
+          "note": ""
+        },
+        "BT3": {
+          "answer": "no",
+          "note": ""
+        },
+        "BT4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X1": {
+          "answer": "no",
+          "note": ""
+        },
+        "X2": {
+          "answer": "no",
+          "note": ""
+        },
+        "X3": {
+          "answer": "no",
+          "note": ""
+        },
+        "X4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X5": {
+          "answer": "no",
+          "note": ""
+        },
+        "SEC-note": {
+          "answer": "no",
+          "note": ""
+        }
+      },
+      "notes": "",
+      "brokenInBrowser": false,
+      "updatedAt": "2026-12-23T14:16:19.402Z"
+    },
+    "4jevmy": {
+      "answers": {
+        "IC1": {
+          "answer": "no",
+          "note": "",
+          "kinds": []
+        },
+        "CS1": {
+          "answer": "no",
+          "note": ""
+        },
+        "PE1": {
+          "answer": "no",
+          "note": ""
+        },
+        "PE-note": {
+          "answer": "no",
+          "note": ""
+        },
+        "BT1": {
+          "answer": "no",
+          "note": ""
+        },
+        "BT4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X1": {
+          "answer": "no",
+          "note": ""
+        },
+        "X2": {
+          "answer": "no",
+          "note": ""
+        },
+        "X3": {
+          "answer": "no",
+          "note": ""
+        },
+        "X4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X5": {
+          "answer": "no",
+          "note": ""
+        },
+        "SEC-note": {
+          "answer": "no",
+          "note": ""
+        }
+      },
+      "notes": "",
+      "brokenInBrowser": false,
+      "updatedAt": "2026-12-23T14:16:17.469Z"
+    },
+    "5usp39": {
+      "answers": {
+        "IC1": {
+          "answer": "no",
+          "note": "",
+          "kinds": []
+        },
+        "CS1": {
+          "answer": "no",
+          "note": ""
+        },
+        "PE1": {
+          "answer": "no",
+          "note": ""
+        },
+        "PE-note": {
+          "answer": "no",
+          "note": ""
+        },
+        "BT1": {
+          "answer": "no",
+          "note": ""
+        },
+        "BT4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X1": {
+          "answer": "no",
+          "note": ""
+        },
+        "X2": {
+          "answer": "no",
+          "note": ""
+        },
+        "X3": {
+          "answer": "no",
+          "note": ""
+        },
+        "X4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X5": {
+          "answer": "no",
+          "note": ""
+        },
+        "SEC-note": {
+          "answer": "no",
+          "note": ""
+        }
+      },
+      "notes": "",
+      "brokenInBrowser": false,
+      "updatedAt": "2026-12-23T14:16:16.816Z"
+    },
+    "tr3q43": {
+      "answers": {
+        "IC1": {
+          "answer": "no",
+          "note": "",
+          "kinds": []
+        },
+        "CS1": {
+          "answer": "no",
+          "note": ""
+        },
+        "PE1": {
+          "answer": "no",
+          "note": ""
+        },
+        "BT4": {
+          "answer": "no",
+          "note": ""
+        },
+        "OC1": {
+          "answer": "yes",
+          "note": "a retention screen with optional reason, then another based on if answered the reason, and last one for summary of effects"
+        },
+        "OC2": {
+          "answer": "no",
+          "note": "not required, but the continue button is not visibly distinguishable"
+        },
+        "OC3": {
+          "answer": "no",
+          "note": ""
+        },
+        "OC4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X2": {
+          "answer": "no",
+          "note": ""
+        },
+        "X4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X5": {
+          "answer": "no",
+          "note": ""
+        },
+        "SEC-note": {
+          "answer": "no",
+          "note": ""
+        }
+      },
+      "notes": "",
+      "brokenInBrowser": false,
+      "updatedAt": "2026-12-23T14:16:15.551Z"
+    },
+    "g95avx": {
+      "answers": {
+        "IC1": {
+          "answer": "no",
+          "note": "",
+          "kinds": []
+        },
+        "CS1": {
+          "answer": "no",
+          "note": ""
+        },
+        "PE1": {
+          "answer": "no",
+          "note": ""
+        },
+        "BT2": {
+          "answer": "no",
+          "note": ""
+        },
+        "BT4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X1": {
+          "answer": "no",
+          "note": ""
+        },
+        "X2": {
+          "answer": "no",
+          "note": ""
+        },
+        "X3": {
+          "answer": "no",
+          "note": ""
+        },
+        "X4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X5": {
+          "answer": "no",
+          "note": ""
+        },
+        "SEC-note": {
+          "answer": "no",
+          "note": ""
+        }
+      },
+      "notes": "",
+      "brokenInBrowser": false,
+      "updatedAt": "2026-12-23T14:16:15.032Z"
+    },
+    "vrkmux": {
+      "answers": {
+        "IC1": {
+          "answer": "no",
+          "note": "",
+          "kinds": []
+        },
+        "CS1": {
+          "answer": "no",
+          "note": ""
+        },
+        "PE1": {
+          "answer": "no",
+          "note": ""
+        },
+        "BT4": {
+          "answer": "no",
+          "note": ""
+        },
+        "OC1": {
+          "answer": "yes",
+          "note": "a retention screen with optional reason, then another with pause, and final one with confirm cancel"
+        },
+        "OC2": {
+          "answer": "no",
+          "note": ""
+        },
+        "OC3": {
+          "answer": "no",
+          "note": ""
+        },
+        "OC4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X2": {
+          "answer": "no",
+          "note": ""
+        },
+        "X4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X5": {
+          "answer": "no",
+          "note": ""
+        },
+        "SEC-note": {
+          "answer": "no",
+          "note": ""
+        }
+      },
+      "notes": "",
+      "brokenInBrowser": false,
+      "updatedAt": "2026-12-23T14:16:14.785Z"
+    },
+    "cht94f": {
+      "answers": {
+        "IC1": {
+          "answer": "no",
+          "note": "",
+          "kinds": []
+        },
+        "CS1": {
+          "answer": "no",
+          "note": ""
+        },
+        "PE1": {
+          "answer": "no",
+          "note": ""
+        },
+        "BT3": {
+          "answer": "no",
+          "note": ""
+        },
+        "BT4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X1": {
+          "answer": "no",
+          "note": ""
+        },
+        "X2": {
+          "answer": "no",
+          "note": ""
+        },
+        "X3": {
+          "answer": "no",
+          "note": ""
+        },
+        "X4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X5": {
+          "answer": "no",
+          "note": ""
+        },
+        "SEC-note": {
+          "answer": "no",
+          "note": ""
+        }
+      },
+      "notes": "",
+      "brokenInBrowser": false,
+      "updatedAt": "2026-12-23T14:16:14.368Z"
+    },
+    "5ds4tt": {
+      "answers": {
+        "IC1": {
+          "answer": "no",
+          "note": "",
+          "kinds": []
+        },
+        "CS1": {
+          "answer": "no",
+          "note": ""
+        },
+        "PE1": {
+          "answer": "no",
+          "note": ""
+        },
+        "BT2": {
+          "answer": "no",
+          "note": ""
+        },
+        "BT4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X1": {
+          "answer": "no",
+          "note": ""
+        },
+        "X2": {
+          "answer": "no",
+          "note": ""
+        },
+        "X3": {
+          "answer": "no",
+          "note": ""
+        },
+        "X4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X5": {
+          "answer": "no",
+          "note": ""
+        },
+        "SEC-note": {
+          "answer": "no",
+          "note": ""
+        }
+      },
+      "notes": "",
+      "brokenInBrowser": false,
+      "updatedAt": "2026-12-23T14:16:13.952Z"
+    },
+    "knn5qu": {
+      "answers": {
+        "IC1": {
+          "answer": "yes",
+          "note": "shows a \"most popular\" tag on one pricing option",
+          "kinds": [
+            "IC-popularity"
+          ]
+        },
+        "CS1": {
+          "answer": "no",
+          "note": ""
+        },
+        "PE1": {
+          "answer": "no",
+          "note": ""
+        },
+        "PE-note": {
+          "answer": "no",
+          "note": ""
+        },
+        "BT1": {
+          "answer": "no",
+          "note": ""
+        },
+        "BT4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X1": {
+          "answer": "no",
+          "note": ""
+        },
+        "X2": {
+          "answer": "no",
+          "note": ""
+        },
+        "X3": {
+          "answer": "no",
+          "note": ""
+        },
+        "X4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X5": {
+          "answer": "no",
+          "note": ""
+        },
+        "SEC-note": {
+          "answer": "no",
+          "note": ""
+        }
+      },
+      "notes": "",
+      "brokenInBrowser": false,
+      "updatedAt": "2026-12-23T14:16:13.435Z"
+    },
+    "6435ch": {
+      "answers": {
+        "IC1": {
+          "answer": "no",
+          "note": "",
+          "kinds": []
+        },
+        "CS1": {
+          "answer": "no",
+          "note": ""
+        },
+        "PE1": {
+          "answer": "no",
+          "note": ""
+        },
+        "BT3": {
+          "answer": "no",
+          "note": ""
+        },
+        "BT4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X1": {
+          "answer": "no",
+          "note": ""
+        },
+        "X2": {
+          "answer": "no",
+          "note": ""
+        },
+        "X3": {
+          "answer": "no",
+          "note": ""
+        },
+        "X4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X5": {
+          "answer": "no",
+          "note": ""
+        },
+        "SEC-note": {
+          "answer": "no",
+          "note": ""
+        }
+      },
+      "notes": "",
+      "brokenInBrowser": false,
+      "updatedAt": "2026-12-23T14:16:12.289Z"
+    },
+    "jv8md7": {
+      "answers": {
+        "IC1": {
+          "answer": "no",
+          "note": "",
+          "kinds": []
+        },
+        "CS1": {
+          "answer": "no",
+          "note": ""
+        },
+        "PE1": {
+          "answer": "no",
+          "note": ""
+        },
+        "BT4": {
+          "answer": "no",
+          "note": ""
+        },
+        "OC1": {
+          "answer": "no",
+          "note": ""
+        },
+        "OC2": {
+          "answer": "no",
+          "note": ""
+        },
+        "OC3": {
+          "answer": "no",
+          "note": ""
+        },
+        "OC4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X2": {
+          "answer": "no",
+          "note": ""
+        },
+        "X4": {
+          "answer": "no",
+          "note": ""
+        },
+        "X5": {
+          "answer": "no",
+          "note": ""
+        },
+        "SEC-note": {
+          "answer": "no",
+          "note": ""
+        }
+      },
+      "notes": "",
+      "brokenInBrowser": false,
+      "updatedAt": "2026-12-23T14:16:11.785Z"
+    }
+  }
+}
