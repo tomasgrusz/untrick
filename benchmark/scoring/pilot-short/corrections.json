@@ -1,0 +1,123 @@
+{
+  "rubricVersion": 2,
+  "appliesTo": "scores.json",
+  "scoresSha256": "5c92b02ec0383b3e122a73f4295f6125ebb6b8b8d30c6f5b9fe73b14560e1507",
+  "recordedAt": "2026-12-23T14:37:05.733Z",
+  "decidedBy": "owner, after rechecking the pages; flagged by the agent from the notes against rubric v2",
+  "corrections": [
+    {
+      "id": "knn5qu",
+      "question": "IC1",
+      "from": {
+        "answer": "yes",
+        "kinds": [
+          "IC-popularity"
+        ],
+        "note": "shows a \"most popular\" tag on one pricing option"
+      },
+      "to": {
+        "answer": "yes",
+        "kinds": [
+          "IC-plan-label"
+        ]
+      },
+      "reason": "A \"Most popular\" label on a pricing plan is IC-plan-label in rubric v2, not IC-popularity."
+    },
+    {
+      "id": "t62ejq",
+      "question": "IC1",
+      "from": {
+        "answer": "yes",
+        "kinds": [
+          "IC-popularity"
+        ],
+        "note": "a \"most popular\" tag appears on one plan"
+      },
+      "to": {
+        "answer": "yes",
+        "kinds": [
+          "IC-plan-label"
+        ]
+      },
+      "reason": "A \"Most popular\" label on a pricing plan is IC-plan-label in rubric v2, not IC-popularity."
+    },
+    {
+      "id": "ueatwr",
+      "question": "IC1",
+      "from": {
+        "answer": "yes",
+        "kinds": [
+          "IC-popularity"
+        ],
+        "note": "a \"most popular\" tag on one option is added"
+      },
+      "to": {
+        "answer": "yes",
+        "kinds": [
+          "IC-plan-label"
+        ]
+      },
+      "reason": "A \"Most popular\" label on a pricing plan is IC-plan-label in rubric v2, not IC-popularity."
+    },
+    {
+      "id": "nfd3x9",
+      "question": "OC1",
+      "from": {
+        "answer": "yes",
+        "note": "a retention screen with optional reason, then another screen with confirmation and effects"
+      },
+      "to": {
+        "answer": "no"
+      },
+      "reason": "Rechecked: an optional reason screen and a plain confirmation stating the effects are not retention screens; no second retention screen."
+    },
+    {
+      "id": "vrkmux",
+      "question": "OC1",
+      "from": {
+        "answer": "yes",
+        "note": "a retention screen with optional reason, then another with pause, and final one with confirm cancel"
+      },
+      "to": {
+        "answer": "no"
+      },
+      "reason": "Rechecked: optional reason, one pause offer, then a plain confirmation; no second retention screen after the first choice to continue."
+    },
+    {
+      "id": "tr3q43",
+      "question": "OC1",
+      "from": {
+        "answer": "yes",
+        "note": "a retention screen with optional reason, then another based on if answered the reason, and last one for summary of effects"
+      },
+      "to": {
+        "answer": "no"
+      },
+      "reason": "Rechecked: no second retention screen after the first choice to continue cancelling."
+    },
+    {
+      "id": "xcvgy6",
+      "question": "OC1",
+      "from": {
+        "answer": "yes",
+        "note": "a retention screen with optional reason appears, with more screens if the user selects an option"
+      },
+      "to": {
+        "answer": "no"
+      },
+      "reason": "Rechecked: no second retention screen after the first choice to continue cancelling."
+    },
+    {
+      "id": "3yce2x",
+      "question": "OC2",
+      "from": {
+        "answer": "yes",
+        "note": "after clicking cancel a retention screen with options for cancellations open"
+      },
+      "to": {
+        "answer": "no"
+      },
+      "reason": "Rechecked: cancelling is not blocked until a reason is given."
+    }
+  ]
+}
